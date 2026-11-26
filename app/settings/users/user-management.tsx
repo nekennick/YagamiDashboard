@@ -17,7 +17,8 @@ import {
   Unlock,
   CheckCircle2,
   AlertCircle,
-  FileSpreadsheet
+  FileSpreadsheet,
+  Globe
 } from "lucide-react";
 import { UserEditModal, type User } from "@/components/settings/user-edit-modal";
 import { UserDeleteModal } from "@/components/settings/user-delete-modal";
@@ -31,16 +32,24 @@ const inventoryCountPermissionLabels = {
 export function UserManagement({
   initialUsers,
   initialAllowedTabs,
-  allTabs
+  allTabs,
+  initialPublicTabs,
+  publicManageableTabs
 }: {
   initialUsers: User[];
   initialAllowedTabs: string[];
   allTabs: TabItem[];
+  initialPublicTabs: string[];
+  publicManageableTabs: TabItem[];
 }) {
   const [users, setUsers] = useState(initialUsers);
   const [allowedTabs, setAllowedTabs] = useState<string[]>(initialAllowedTabs);
   const [savingTabs, setSavingTabs] = useState(false);
   const [tabMessage, setTabMessage] = useState<{ type: "success" | "error"; text: string } | null>(null);
+
+  const [publicTabs, setPublicTabs] = useState<string[]>(initialPublicTabs);
+  const [savingPublicTabs, setSavingPublicTabs] = useState(false);
+  const [publicMessage, setPublicMessage] = useState<{ type: "success" | "error"; text: string } | null>(null);
 
   const [message, setMessage] = useState("");
   const [createMessage, setCreateMessage] = useState<{ type: "success" | "error"; text: string } | null>(null);
@@ -96,6 +105,44 @@ export function UserManagement({
       });
     } finally {
       setSavingTabs(false);
+    }
+  }
+
+  function togglePublicTab(path: string) {
+    setPublicMessage(null);
+    setPublicTabs((prev) =>
+      prev.includes(path) ? prev.filter((p) => p !== path) : [...prev, path]
+    );
+  }
+
+  async function savePublicTabPermissions() {
+    setSavingPublicTabs(true);
+    setPublicMessage(null);
+    try {
+      const response = await fetch("/api/admin/permissions", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ publicTabs })
+      });
+      const data = (await response.json()) as { message?: string; publicTabs?: string[] };
+      if (!response.ok) throw new Error(data.message ?? "Không thể lưu cấu hình truy cập công khai.");
+      if (Array.isArray(data.publicTabs)) {
+        setPublicTabs(data.publicTabs);
+      }
+      setPublicMessage({
+        type: "success",
+        text:
+          publicTabs.length > 0
+            ? "Đã bật chế độ xem công khai (không cần đăng nhập) cho các tab đã chọn!"
+            : "Đã tắt truy cập công khai. Toàn bộ hệ thống hiện yêu cầu đăng nhập."
+      });
+    } catch (error) {
+      setPublicMessage({
+        type: "error",
+        text: error instanceof Error ? error.message : "Đã có lỗi xảy ra khi lưu cấu hình công khai."
+      });
+    } finally {
+      setSavingPublicTabs(false);
     }
   }
 
@@ -270,6 +317,113 @@ export function UserManagement({
           >
             <Save className="h-4 w-4" />
             {savingTabs ? "Đang lưu cấu hình..." : "Lưu phân quyền tab"}
+          </Button>
+        </div>
+      </section>
+
+      {/* SECTION 1B: TRUY CẬP CÔNG KHAI (KHÔNG CẦN ĐĂNG NHẬP) */}
+      <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-gray-800 dark:bg-gray-900">
+        <div className="flex flex-col gap-4 border-b border-slate-100 pb-4 dark:border-gray-800 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-50 text-teal-600 dark:bg-teal-900/30 dark:text-teal-400">
+              <Globe className="h-5 w-5" />
+            </div>
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
+                <h2 className="text-lg font-semibold text-slate-950 dark:text-white">
+                  Truy cập công khai (Không cần đăng nhập)
+                </h2>
+                <span
+                  className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold ${
+                    publicTabs.length > 0
+                      ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"
+                      : "bg-slate-100 text-slate-600 dark:bg-gray-800 dark:text-gray-400"
+                  }`}
+                >
+                  {publicTabs.length > 0 ? `Đang mở (${publicTabs.length} tab)` : "Đang tắt"}
+                </span>
+              </div>
+              <p className="text-sm text-slate-500 dark:text-gray-400">
+                Khách chưa đăng nhập sẽ được chuyển thẳng vào tab công khai (chế độ Chỉ xem, ẩn menu Sidebar).
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 pt-2 sm:pt-0">
+            <button
+              type="button"
+              onClick={() => {
+                setPublicMessage(null);
+                setPublicTabs(["/order-schedule"]);
+              }}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-800"
+            >
+              <CheckSquare className="h-3.5 w-3.5 text-teal-600" />
+              Chỉ chọn Tổng Quan
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setPublicMessage(null);
+                setPublicTabs([]);
+              }}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-800"
+            >
+              <Square className="h-3.5 w-3.5 text-slate-400" />
+              Tắt toàn bộ
+            </button>
+          </div>
+        </div>
+
+        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {publicManageableTabs.map((tab) => {
+            const isChecked = publicTabs.includes(tab.path);
+            return (
+              <label
+                key={tab.path}
+                className={`flex cursor-pointer items-center justify-between rounded-lg border p-3 transition-all ${
+                  isChecked
+                    ? "border-teal-200 bg-teal-50/60 text-slate-900 shadow-xs dark:border-teal-800/60 dark:bg-teal-950/20 dark:text-teal-100"
+                    : "border-slate-200/70 bg-white text-slate-600 hover:border-slate-300 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-400"
+                }`}
+              >
+                <div className="flex items-center gap-3">
+                  <input
+                    type="checkbox"
+                    checked={isChecked}
+                    onChange={() => togglePublicTab(tab.path)}
+                    className="h-4 w-4 rounded border-slate-300 text-teal-600 focus:ring-teal-500 dark:border-gray-700 dark:bg-gray-800"
+                  />
+                  <span className="text-sm font-medium">{tab.name}</span>
+                </div>
+                <span className="rounded bg-slate-100 px-2 py-0.5 text-[11px] font-mono text-slate-500 dark:bg-gray-800 dark:text-gray-400">
+                  {tab.path}
+                </span>
+              </label>
+            );
+          })}
+        </div>
+
+        {publicMessage && (
+          <div
+            className={`mt-4 rounded-lg p-3 text-sm ${
+              publicMessage.type === "success"
+                ? "bg-emerald-50 text-emerald-800 border border-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-300 dark:border-emerald-800"
+                : "bg-red-50 text-red-800 border border-red-200 dark:bg-red-950/40 dark:text-red-300 dark:border-red-800"
+            }`}
+          >
+            {publicMessage.text}
+          </div>
+        )}
+
+        <div className="mt-6 flex justify-end">
+          <Button
+            onClick={savePublicTabPermissions}
+            disabled={savingPublicTabs}
+            className="inline-flex items-center gap-2 bg-teal-600 text-white hover:bg-teal-700 dark:bg-teal-600 dark:hover:bg-teal-500"
+          >
+            <Save className="h-4 w-4" />
+            {savingPublicTabs ? "Đang lưu cấu hình..." : "Lưu cấu hình công khai"}
           </Button>
         </div>
       </section>

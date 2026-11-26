@@ -1,9 +1,14 @@
 import { UserManagement } from "@/app/settings/users/user-management";
 import { prisma } from "@/lib/prisma";
-import { getMemberAllowedTabs, MANAGEABLE_TABS } from "@/lib/auth/permissions";
+import {
+  getMemberAllowedTabs,
+  getPublicAllowedTabs,
+  MANAGEABLE_TABS,
+  PUBLIC_MANAGEABLE_TABS
+} from "@/lib/auth/permissions";
 
 export default async function UsersPage() {
-  const [users, allowedTabs] = await Promise.all([
+  const [users, allowedTabs, publicTabs] = await Promise.all([
     prisma.user.findMany({
       orderBy: [{ role: "asc" }, { username: "asc" }],
       select: {
@@ -17,7 +22,8 @@ export default async function UsersPage() {
         countPermissions: { select: { permission: true } }
       }
     }),
-    getMemberAllowedTabs()
+    getMemberAllowedTabs(),
+    getPublicAllowedTabs()
   ]);
 
   return (
@@ -42,6 +48,8 @@ export default async function UsersPage() {
         }))}
         initialAllowedTabs={allowedTabs}
         allTabs={MANAGEABLE_TABS}
+        initialPublicTabs={publicTabs}
+        publicManageableTabs={PUBLIC_MANAGEABLE_TABS}
       />
     </div>
   );

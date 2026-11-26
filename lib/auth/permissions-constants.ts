@@ -25,3 +25,9 @@ export const MANAGEABLE_TABS: TabItem[] = [
 
 export const DEFAULT_MEMBER_TABS = ["/order-schedule", "/stocktake"];
 export const memberTabsCookieName = "yagami_member_tabs";
+
+export const PUBLIC_MANAGEABLE_TABS: TabItem[] = MANAGEABLE_TABS.filter(
+  (tab) => tab.group !== "settings"
+);
+export const DEFAULT_PUBLIC_TABS = ["/order-schedule"];
+export const publicTabsCookieName = "yagami_public_tabs";

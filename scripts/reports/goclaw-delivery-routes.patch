@@ -1,0 +1,24 @@
+--- a/scripts/kv_morning_report.py
++++ b/scripts/kv_morning_report.py
+@@ -1,6 +1,9 @@
+ #!/usr/bin/env python3
+ import csv, datetime as dt, gzip, json, time, urllib.parse, urllib.request
+ from pathlib import Path
++import sys
++sys.path.insert(0, str(Path(__file__).resolve().parent / '.python-libs'))
++from delivery_routes import delivery_warehouse
+ from PIL import Image, ImageDraw, ImageFont
+ ROOT=Path('.').resolve(); DATA=ROOT/'data/kiotviet'; TZ=dt.timezone(dt.timedelta(hours=7))
+ WAREHOUSES=['Tổng kho YAGAMI','KHO YAGAMI BÌNH DƯƠNG']; CODES=['SML','SMN','SLTL','MYG']
+@@ -155,8 +158,9 @@
+  branch_with=set(o.get('customerCode') for o in in_sched); miss=[b for b in sched if b['customerCode'] not in branch_with]
+  by_wh={w:[] for w in WAREHOUSES}; miss_wh={w:[] for w in WAREHOUSES}; out_wh={w:[] for w in WAREHOUSES}; ext_wh={w:[] for w in WAREHOUSES}
+  for o in in_sched:
+-  if o.get('branchName') in by_wh: by_wh[o.get('branchName')].append(o)
+- for b in miss: miss_wh[wh_display(b.get('warehouse'))].append(b)
++  w=delivery_warehouse(kb,sc[o['customerCode']],o.get('branchName'))
++  if w in by_wh: by_wh[w].append(o)
++ for b in miss: miss_wh[delivery_warehouse(kb,b)].append(b)
+  for o in out_sched:
+   if o.get('branchName') in out_wh: out_wh[o.get('branchName')].append(o)
+  for o in ext_today:

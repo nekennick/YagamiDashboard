@@ -20,11 +20,13 @@ import {
   CheckCircle2,
   AlertTriangle,
   ExternalLink,
-  Pencil
+  Pencil,
+  MessageSquare
 } from "lucide-react";
 import type { GoogleSheetPreviewResult } from "@/lib/google-sheets/purchase-sync";
 import { Button } from "@/components/ui/button";
 import { numberToVietnameseWords } from "@/lib/utils/number-to-words";
+import { ZaloPendingModal } from "./zalo-pending-modal";
 
 export type ProductItem = {
   id: number;
@@ -271,6 +273,28 @@ export const PurchaseOrderForm: React.FC<Props> = ({
     }>
   >([]);
 
+  // Zalo Pending Import State
+  const [showZaloModal, setShowZaloModal] = useState(false);
+  const [zaloPendingCount, setZaloPendingCount] = useState(0);
+
+  const refreshZaloPendingCount = async () => {
+    try {
+      const res = await fetch("/api/purchase-orders/zalo-pending");
+      const data = await res.json();
+      if (data.success && typeof data.total === "number") {
+        setZaloPendingCount(data.total);
+      }
+    } catch {
+      // bỏ qua lỗi nếu chưa có kết nối
+    }
+  };
+
+  useEffect(() => {
+    refreshZaloPendingCount();
+    const timer = setInterval(refreshZaloPendingCount, 15000);
+    return () => clearInterval(timer);
+  }, []);
+
   // Submission State
   const [submitting, setSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
@@ -471,6 +495,88 @@ export const PurchaseOrderForm: React.FC<Props> = ({
       }`;
     setImportNotice({ type: "success", message: summaryMsg });
     setTimeout(() => setImportNotice(null), 7000);
+  };
+
+  const handleApplyZaloItems = async (
+    approvedItems: Array<{
+      id: number;
+      productId: number;
+      productCode: string;
+      productName: string;
+      unit: string;
+      quantity: number;
+      price: number;
+      amount: number;
+      senderName: string;
+      isUserSelected?: boolean;
+    }>
+  ) => {
+    if (approvedItems.length === 0) return;
+
+    // Xác nhận nguồn còn hiệu lực trước khi cộng số lượng vào phiếu đang soạn.
+    const approval = await fetch("/api/purchase-orders/zalo-pending/approve", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        items: approvedItems.map((item) => ({
+          id: item.id,
+          approvedCode: item.productCode,
+          approvedName: item.productName,
+          productId: item.productId,
+          isUserSelected: Boolean(item.isUserSelected),
+        })),
+      }),
+    });
+    const approvalResult = await approval.json();
+    if (!approval.ok || !approvalResult.success) {
+      throw new Error(approvalResult.message || "Gợi ý Zalo không còn hợp lệ. Vui lòng tải lại danh sách.");
+    }
+
+    let addedCount = 0;
+    let mergedCount = 0;
+
+    setLineItems((prev) => {
+      const next = [...prev];
+      approvedItems.forEach((newItem) => {
+        const existingIdx = next.findIndex((item) => item.productId === newItem.productId);
+        if (existingIdx !== -1) {
+          const current = next[existingIdx];
+          const newQty = Number(current.quantity) + Number(newItem.quantity);
+          const price = Number(current.price);
+          next[existingIdx] = {
+            ...current,
+            quantity: newQty,
+            amount: newQty * price,
+          };
+          mergedCount++;
+        } else {
+          next.push({
+            productId: newItem.productId,
+            productCode: newItem.productCode,
+            productName: newItem.productName,
+            unit: newItem.unit,
+            quantity: newItem.quantity,
+            price: newItem.price,
+            amount: newItem.amount,
+          });
+          addedCount++;
+        }
+      });
+      return next;
+    });
+
+    refreshZaloPendingCount();
+
+    // Tự động điền người giao hàng nếu chưa có
+    if (!delivererName.trim() && approvedItems[0]?.senderName) {
+      setDelivererName(approvedItems[0].senderName);
+    }
+
+    const summaryMsg = `Đã đưa ${addedCount} mặt hàng từ Zalo vào phiếu nhập${
+      mergedCount > 0 ? ` (cộng dồn ${mergedCount} mặt hàng trùng)` : ""
+    } thành công!`;
+    setImportNotice({ type: "success", message: summaryMsg });
+    setTimeout(() => setImportNotice(null), 6000);
   };
 
   // Fetch Suppliers
@@ -904,6 +1010,23 @@ export const PurchaseOrderForm: React.FC<Props> = ({
                   <FileSpreadsheet className="h-4 w-4 text-emerald-600" />
                 )}
                 <span>{isImporting ? "Đang đọc..." : "Nhập Excel"}</span>
+              </Button>
+
+              {/* Nút Duyệt hàng từ Zalo */}
+              <Button
+                type="button"
+                variant="outline"
+                onClick={() => setShowZaloModal(true)}
+                className="h-10 px-3.5 rounded-xl border border-blue-300 bg-blue-50 hover:bg-blue-100 text-blue-800 dark:border-blue-800 dark:bg-blue-950/60 dark:text-blue-300 dark:hover:bg-blue-900/60 text-xs font-semibold gap-2 shadow-sm shrink-0 transition"
+                title="Duyệt các mặt hàng nhận được từ nhóm Zalo kho"
+              >
+                <MessageSquare className="h-4 w-4 text-blue-600 dark:text-blue-400" />
+                <span>Duyệt hàng từ Zalo</span>
+                {zaloPendingCount > 0 && (
+                  <span className="inline-flex items-center justify-center px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-blue-600 text-white animate-pulse">
+                    {zaloPendingCount}
+                  </span>
+                )}
               </Button>
 
               {/* Nút Đồng bộ Google Sheet */}
@@ -1849,6 +1972,13 @@ export const PurchaseOrderForm: React.FC<Props> = ({
           </div>
         </div>
       )}
+      {/* Modal Duyệt hàng từ Zalo */}
+      <ZaloPendingModal
+        isOpen={showZaloModal}
+        onClose={() => setShowZaloModal(false)}
+        products={products}
+        onApply={handleApplyZaloItems}
+      />
     </div>
   );
 };

@@ -101,6 +101,7 @@ model Product {
   inventoryPositionVersions InventoryPositionVersion[]
   purchaseOrderItems        PurchaseOrderItem[]
   stockOutOrderItems        StockOutOrderItem[]
+  selectedZaloImports       ZaloPendingImport[]
 
   @@index([code])
   @@index([name])
@@ -686,6 +687,7 @@ model PurchaseOrder {
   createdBy         User?               @relation("PurchaseOrderCreator", fields: [createdById], references: [id], onDelete: SetNull)
   items             PurchaseOrderItem[]
   sheetSyncs        GoogleSheetPurchaseSync[]
+  zaloPendingImports ZaloPendingImport[]
   createdAt         DateTime            @default(now())
   updatedAt         DateTime            @updatedAt
 
@@ -773,4 +775,55 @@ model StockOutOrderItem {
 
   @@index([stockOutOrderId])
   @@index([productId])
+}
+
+model ZaloPendingImport {
+  id              Int            @id @default(autoincrement())
+  sourceId        Int?
+  sourceItemKey   String?
+  source          ZaloInventoryMessage? @relation(fields: [sourceId], references: [id])
+  senderName      String?
+  senderId        String?
+  threadId        String?
+  rawMessage      String?
+  rawItemName     String
+  quantity        Decimal
+  unit            String?
+  status          String         @default("READY")
+  matchedCode     String?
+  matchedName     String?
+  candidates      Json?
+  importStatus    String         @default("PENDING")
+  approvedCode    String?
+  approvedName    String?
+  purchaseOrderId Int?
+  purchaseOrder   PurchaseOrder? @relation(fields: [purchaseOrderId], references: [id], onDelete: SetNull)
+  receivedDate    String?
+  receivedTime    String?
+  createdAt       DateTime       @default(now())
+  approvedAt      DateTime?
+  lookupKey       String?
+  selectedProductId Int?
+  selectedProduct Product?       @relation(fields: [selectedProductId], references: [id], onDelete: SetNull)
+
+  @@index([importStatus])
+  @@index([lookupKey])
+  @@unique([sourceId, sourceItemKey])
+}
+
+model ZaloInventoryMessage {
+  id          Int       @id @default(autoincrement())
+  accountId   String
+  threadId    String
+  msgId       String
+  cliMsgId    String?
+  senderId    String?
+  rawMessage  String?
+  sentAt      DateTime?
+  recalledAt  DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  items       ZaloPendingImport[]
+
+  @@unique([accountId, threadId, msgId])
 }

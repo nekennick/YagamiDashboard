@@ -45,3 +45,10 @@ Each branch record has:
 ## Sharing Rule
 
 Do not put secrets, API keys, database files, or `.env` values in this folder. This folder is meant to be safe to copy and share with other AI agents.
+
+
+## Delivery warehouse exceptions (2026-11-24)
+
+`warehouse` remains the owning warehouse. Resolve delivery grouping from `rules.deliveryWarehouseOverrides[customerCode]` when present. This rule applies to scheduled deliveries and missing branches, not inventory ownership.
+
+KH000221 and KH000222 belong to BINH_DUONG and are delivered by CAO_LANH on THỨ 3. Keep stock demand with the warehouse on the order. The approved route source is `deliveryScheduleSource` (B1:I31 only).

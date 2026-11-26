@@ -1,5 +1,54 @@
 [
   {
+    "hash": "17313e7949b27402329083e5d3bf6189b71f6176",
+    "shortHash": "17313e7",
+    "message": "Sao lưu",
+    "author": "nekennick",
+    "date": "2026-11-19"
+  },
+  {
+    "hash": "077cd149ae97dcc05abb295a8a4b586285a04af1",
+    "shortHash": "077cd14",
+    "message": "feat(inventory): implement dynamic cut-off, cross-tab reconciliation, and deep investigation for stocktake",
+    "author": "nekennick",
+    "date": "2026-10-26"
+  },
+  {
+    "hash": "9af356ce22db9297819c9f8d982f8d42eb28a0ed",
+    "shortHash": "9af356c",
+    "message": "feat(investigation): add cancelled purchase order scanning to auto-explain inventory discrepancies",
+    "author": "nekennick",
+    "date": "2026-10-26"
+  },
+  {
+    "hash": "401584f2c2dfba9776369d53228ddb7cc18ec996",
+    "shortHash": "401584f",
+    "message": "feat(inventory): chuyen gio ket ca kiem ton sang 18h moi ngay",
+    "author": "nekennick",
+    "date": "2026-10-26"
+  },
+  {
+    "hash": "f0f042aa50ac8dba6edf5e4e42ee201c3dd6b451",
+    "shortHash": "f0f042a",
+    "message": "fix(inventory): sua thuat toan buoc nhay snapshot va bo sung phat hien lech giao thoi timing cut-off",
+    "author": "nekennick",
+    "date": "2026-10-26"
+  },
+  {
+    "hash": "529073966058cdc94f366cfa27382598d2cc87a3",
+    "shortHash": "5290739",
+    "message": "fix(inventory): giai thich chi tiet buoc nhay snapshot the kho va toi uu dieu tra kiotviet thoi gian thuc",
+    "author": "nekennick",
+    "date": "2026-10-26"
+  },
+  {
+    "hash": "15c1da3bd2bcdb4564a67003f187551b90ba3c64",
+    "shortHash": "15c1da3",
+    "message": "chore: cập nhật nhật ký changelog",
+    "author": "nekennick",
+    "date": "2026-10-26"
+  },
+  {
     "hash": "db123f4c6ce10fe72c4f3ffc150440357901187d",
     "shortHash": "db123f4",
     "message": "fix(inventory): sửa lỗi nhận diện nhầm phiếu kiểm kho tạm (status 0) thành phiếu đã hủy và loại bỏ chứng từ có độ lệch 0",

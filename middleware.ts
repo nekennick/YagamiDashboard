@@ -1,14 +1,82 @@
 import { NextRequest, NextResponse } from "next/server";
 import { readSessionToken, sessionCookieName, sessionCookieOptions } from "@/lib/auth/session";
-import { DEFAULT_MEMBER_TABS, memberTabsCookieName } from "@/lib/auth/permissions-constants";
+import {
+  DEFAULT_MEMBER_TABS,
+  DEFAULT_PUBLIC_TABS,
+  memberTabsCookieName
+} from "@/lib/auth/permissions-constants";
+
+let cachedPublicTabs: { tabs: string[]; expiresAt: number } | null = null;
+
+async function getPublicTabs(request: NextRequest): Promise<string[]> {
+  const now = Date.now();
+  if (cachedPublicTabs && cachedPublicTabs.expiresAt > now) {
+    return cachedPublicTabs.tabs;
+  }
+
+  const localUrl = `http://127.0.0.1:${process.env.PORT || 3000}/api/auth/public-tabs`;
+  const urlsToTry = [localUrl, new URL("/api/auth/public-tabs", request.url).toString()];
+
+  for (const targetUrl of urlsToTry) {
+    try {
+      const res = await fetch(targetUrl, {
+        cache: "no-store",
+        signal: AbortSignal.timeout(1500)
+      });
+      if (res.ok) {
+        const data = (await res.json()) as { publicTabs?: unknown };
+        if (Array.isArray(data.publicTabs)) {
+          const tabs = data.publicTabs.filter((p): p is string => typeof p === "string");
+          cachedPublicTabs = { tabs, expiresAt: now + 3000 };
+          return tabs;
+        }
+      }
+    } catch {
+      // Thử URL tiếp theo hoặc fallback
+    }
+  }
+
+  return DEFAULT_PUBLIC_TABS;
+}
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  if (pathname === "/login" || pathname.startsWith("/api/auth/") || pathname.startsWith("/docs/")) return NextResponse.next();
+  if (
+    pathname === "/login" ||
+    pathname === "/og-image.png" ||
+    pathname === "/og-yagami.png" ||
+    pathname === "/yagami-logo.png" ||
+    pathname.startsWith("/opengraph-image") ||
+    pathname.startsWith("/api/auth/") ||
+    pathname.startsWith("/docs/") ||
+    pathname.startsWith("/api/internal/") ||
+    pathname === "/api/purchase-orders/zalo-pending"
+  ) {
+    return NextResponse.next();
+  }
 
   const rawToken = request.cookies.get(sessionCookieName)?.value;
   const session = await readSessionToken(rawToken);
-  if (!session) return denyUnauthenticated(request);
+  if (!session) {
+    // Không cho phép truy cập API khi chưa đăng nhập
+    if (pathname.startsWith("/api/")) {
+      return denyUnauthenticated(request);
+    }
+
+    const publicTabs = await getPublicTabs(request);
+    if (publicTabs.length > 0) {
+      const publicSet = new Set(publicTabs);
+      if (isPathAllowedForMember(pathname, publicSet)) {
+        return NextResponse.next();
+      }
+      if (pathname === "/") {
+        const targetPath = publicSet.has("/order-schedule") ? "/order-schedule" : publicTabs[0];
+        return NextResponse.redirect(new URL(targetPath, request.url));
+      }
+    }
+
+    return denyUnauthenticated(request);
+  }
   if (session.role === "ADMIN") return allowRequest(request, rawToken);
 
   // Chặn tuyệt đối các khu vực Quản trị đối với Member

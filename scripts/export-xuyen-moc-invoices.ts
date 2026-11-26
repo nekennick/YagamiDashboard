@@ -50,7 +50,7 @@ async function run() {
   console.log("Đang tải toàn bộ hóa đơn chi nhánh Xuyên Mộc từ KiotViet API (từ 01/01/2026 đến nay)...");
 
   const fromDate = "2026-01-01T00:00:00";
-  const toDate = "2026-11-16T23:59:59";
+  const toDate = "2026-11-24T23:59:59";
 
   const rawInvoices = (await fetchKiotVietList(
     `/invoices?customerCode=KH000106&fromPurchaseDate=${fromDate}&toPurchaseDate=${toDate}`,
@@ -158,7 +158,7 @@ async function run() {
 
   wsInvoices.mergeCells("A2:J2");
   const sub1 = wsInvoices.getCell("A2");
-  sub1.value = `Khách hàng: YAGAMI XUYÊN MỘC (Mã: KH000106) | Thời gian: Từ 01/01/2026 đến 16/11/2026 | Ngày xuất báo cáo: ${new Date().toLocaleString("vi-VN")}`;
+  sub1.value = `Khách hàng: YAGAMI XUYÊN MỘC (Mã: KH000106) | Thời gian: Từ 01/01/2026 đến 24/11/2026 | Ngày xuất báo cáo: ${new Date().toLocaleString("vi-VN")}`;
   sub1.font = { name: "Segoe UI", size: 9.5, italic: true, color: { argb: "FF475569" } };
   sub1.alignment = { vertical: "middle", horizontal: "center" };
   wsInvoices.getRow(2).height = 20;

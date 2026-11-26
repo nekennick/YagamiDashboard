@@ -1,0 +1,3804 @@
+[
+  {
+    "name": "YAGAMI THANH BÌNH",
+    "code": "KH000008",
+    "day": "THỨ 2",
+    "cell": "B3",
+    "dashboard": {
+      "customerCode": "KH000008",
+      "canonicalName": "YAGAMI THANH BÌNH",
+      "rawName": "THANH BÌNH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B3"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B3",
+      "rawName": "THANH BÌNH",
+      "canonicalName": "YAGAMI THANH BÌNH",
+      "customerCode": "KH000008",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI THẠNH PHÚ",
+    "code": "KH000125",
+    "day": "THỨ 3",
+    "cell": "C3",
+    "dashboard": {
+      "customerCode": "KH000125",
+      "canonicalName": "YAGAMI THẠNH PHÚ",
+      "rawName": "THẠNH PHÚ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C3"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C3",
+      "rawName": "THẠNH PHÚ",
+      "canonicalName": "YAGAMI THẠNH PHÚ",
+      "customerCode": "KH000125",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI LONG XUYÊN",
+    "code": "KH000031",
+    "day": "THỨ 4",
+    "cell": "D3",
+    "dashboard": {
+      "customerCode": "KH000031",
+      "canonicalName": "YAGAMI LONG XUYÊN",
+      "rawName": "LONG XUYÊN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D3"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D3",
+      "rawName": "LONG XUYÊN",
+      "canonicalName": "YAGAMI LONG XUYÊN",
+      "customerCode": "KH000031",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI THỐT NỐT",
+    "code": "KH000021",
+    "day": "THỨ 5",
+    "cell": "E3",
+    "dashboard": {
+      "customerCode": "KH000021",
+      "canonicalName": "YAGAMI THỐT NỐT",
+      "rawName": "THỐT NỐT",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E3"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E3",
+      "rawName": "THỐT NỐT",
+      "canonicalName": "YAGAMI THỐT NỐT",
+      "customerCode": "KH000021",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CÀ MAU",
+    "code": "KH000041",
+    "day": "THỨ 6",
+    "cell": "F3",
+    "dashboard": {
+      "customerCode": "KH000041",
+      "canonicalName": "YAGAMI CÀ MAU",
+      "rawName": "CÀ MAU",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F3"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F3",
+      "rawName": "CÀ MAU",
+      "canonicalName": "YAGAMI CÀ MAU",
+      "customerCode": "KH000041",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CÁI TÀU HẠ",
+    "code": "KH000019",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I3",
+    "dashboard": {
+      "customerCode": "KH000019",
+      "canonicalName": "YAGAMI CÁI TÀU HẠ",
+      "rawName": "CÁI TÀU",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I3"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I3",
+      "rawName": "CÁI TÀU",
+      "canonicalName": "YAGAMI CÁI TÀU HẠ",
+      "customerCode": "KH000019",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI AN LONG",
+    "code": "KH000010",
+    "day": "THỨ 2",
+    "cell": "B4",
+    "dashboard": {
+      "customerCode": "KH000010",
+      "canonicalName": "YAGAMI AN LONG",
+      "rawName": "AN LONG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B4"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B4",
+      "rawName": "AN LONG",
+      "canonicalName": "YAGAMI AN LONG",
+      "customerCode": "KH000010",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI BA TRI",
+    "code": "KH000052",
+    "day": "THỨ 3",
+    "cell": "C4",
+    "dashboard": {
+      "customerCode": "KH000052",
+      "canonicalName": "YAGAMI BA TRI",
+      "rawName": "BA TRI",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C4"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C4",
+      "rawName": "BA TRI",
+      "canonicalName": "YAGAMI BA TRI",
+      "customerCode": "KH000052",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI RẠCH GIÁ",
+    "code": "KH000042",
+    "day": "THỨ 4",
+    "cell": "D4",
+    "dashboard": {
+      "customerCode": "KH000042",
+      "canonicalName": "YAGAMI RẠCH GIÁ",
+      "rawName": "RẠCH GIÁ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D4"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D4",
+      "rawName": "RẠCH GIÁ",
+      "canonicalName": "YAGAMI RẠCH GIÁ",
+      "customerCode": "KH000042",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI LẤP VÒ",
+    "code": "KH000024",
+    "day": "THỨ 5",
+    "cell": "E4",
+    "dashboard": {
+      "customerCode": "KH000024",
+      "canonicalName": "YAGAMI LẤP VÒ",
+      "rawName": "LẤP VÒ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E4"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E4",
+      "rawName": "LẤP VÒ",
+      "canonicalName": "YAGAMI LẤP VÒ",
+      "customerCode": "KH000024",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI PHƯỚC LONG-BẠC LIÊU",
+    "code": "KH000075",
+    "day": "THỨ 6",
+    "cell": "F4",
+    "dashboard": {
+      "customerCode": "KH000075",
+      "canonicalName": "YAGAMI PHƯỚC LONG - BẠC LIÊU",
+      "rawName": "PHƯỚC LONG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F4"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F4",
+      "rawName": "PHƯỚC LONG",
+      "canonicalName": "YAGAMI PHƯỚC LONG - BẠC LIÊU",
+      "customerCode": "KH000075",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI PHÚ TÂN",
+    "code": "KH000028",
+    "day": "THỨ 7",
+    "cell": "G4",
+    "dashboard": {
+      "customerCode": "KH000028",
+      "canonicalName": "YAGAMI PHÚ TÂN",
+      "rawName": "PHÚ TÂN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G10"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "G10",
+      "rawName": "PHÚ TÂN",
+      "canonicalName": "YAGAMI PHÚ TÂN",
+      "customerCode": "KH000028",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI HÒA PHÚ - VĨNH LONG",
+    "code": "KH000020",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I4",
+    "dashboard": {
+      "customerCode": "KH000020",
+      "canonicalName": "YAGAMI HÒA PHÚ - VĨNH LONG",
+      "rawName": "HÒA PHÚ",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I4"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I4",
+      "rawName": "HÒA PHÚ",
+      "canonicalName": "YAGAMI HÒA PHÚ - VĨNH LONG",
+      "customerCode": "KH000020",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI HỒNG NGỰ 1",
+    "code": "KH000012",
+    "day": "THỨ 2",
+    "cell": "B5",
+    "dashboard": {
+      "customerCode": "KH000012",
+      "canonicalName": "YAGAMI HỒNG NGỰ",
+      "rawName": "HỒNG NGỰ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B5"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B5",
+      "rawName": "HỒNG NGỰ",
+      "canonicalName": "YAGAMI HỒNG NGỰ",
+      "customerCode": "KH000012",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI BÌNH ĐẠI",
+    "code": "KH000057",
+    "day": "THỨ 3",
+    "cell": "C5",
+    "dashboard": {
+      "customerCode": "KH000057",
+      "canonicalName": "YAGAMI BÌNH ĐẠI",
+      "rawName": "BÌNH ĐẠI",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C5"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C5",
+      "rawName": "BÌNH ĐẠI",
+      "canonicalName": "YAGAMI BÌNH ĐẠI",
+      "customerCode": "KH000057",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI KIÊN LƯƠNG",
+    "code": "KH000060",
+    "day": "THỨ 4",
+    "cell": "D5",
+    "dashboard": {
+      "customerCode": "KH000060",
+      "canonicalName": "YAGAMI KIÊN LƯƠNG",
+      "rawName": "KIÊN LƯƠNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D5"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D5",
+      "rawName": "KIÊN LƯƠNG",
+      "canonicalName": "YAGAMI KIÊN LƯƠNG",
+      "customerCode": "KH000060",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CỜ ĐỎ",
+    "code": "KH000044",
+    "day": "THỨ 5",
+    "cell": "E5",
+    "dashboard": {
+      "customerCode": "KH000044",
+      "canonicalName": "YAGAMI CỜ ĐỎ",
+      "rawName": "CỜ ĐỎ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E5"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E5",
+      "rawName": "CỜ ĐỎ",
+      "canonicalName": "YAGAMI CỜ ĐỎ",
+      "customerCode": "KH000044",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI NĂM CĂN",
+    "code": "KH000076",
+    "day": "THỨ 6",
+    "cell": "F5",
+    "dashboard": {
+      "customerCode": "KH000076",
+      "canonicalName": "YAGAMI NĂM CĂN",
+      "rawName": "NĂM CĂN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F5"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F5",
+      "rawName": "NĂM CĂN",
+      "canonicalName": "YAGAMI NĂM CĂN",
+      "customerCode": "KH000076",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CHỢ MỚI",
+    "code": "KH000029",
+    "day": "THỨ 7",
+    "cell": "G5",
+    "dashboard": {
+      "customerCode": "KH000029",
+      "canonicalName": "YAGAMI CHỢ MỚI",
+      "rawName": "CHỢ MỚI",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G11"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "G11",
+      "rawName": "CHỢ MỚI",
+      "canonicalName": "YAGAMI CHỢ MỚI",
+      "customerCode": "KH000029",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI LAI VUNG",
+    "code": "KH000022",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I5",
+    "dashboard": {
+      "customerCode": "KH000022",
+      "canonicalName": "YAGAMI LAI VUNG",
+      "rawName": "LAI VUNG",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I5"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I5",
+      "rawName": "LAI VUNG",
+      "canonicalName": "YAGAMI LAI VUNG",
+      "customerCode": "KH000022",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TÂN HỒNG",
+    "code": "KH000014",
+    "day": "THỨ 2",
+    "cell": "B6",
+    "dashboard": {
+      "customerCode": "KH000014",
+      "canonicalName": "YAGAMI TÂN HỒNG",
+      "rawName": "TÂN HỒNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B6"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B6",
+      "rawName": "TÂN HỒNG",
+      "canonicalName": "YAGAMI TÂN HỒNG",
+      "customerCode": "KH000014",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI MỎ CÀY NAM",
+    "code": "KH000066",
+    "day": "THỨ 3",
+    "cell": "C6",
+    "dashboard": {
+      "customerCode": "KH000066",
+      "canonicalName": "YAGAMI MỎ CÀY",
+      "rawName": "MỎ CÀY",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C6"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C6",
+      "rawName": "MỎ CÀY NAM",
+      "canonicalName": "YAGAMI MỎ CÀY NAM",
+      "customerCode": "KH000066",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI TRI TÔN",
+    "code": "KH000071",
+    "day": "THỨ 4",
+    "cell": "D6",
+    "dashboard": {
+      "customerCode": "KH000071",
+      "canonicalName": "YAGAMI TRI TÔN",
+      "rawName": "TRI TÔN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D6"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D6",
+      "rawName": "TRI TÔN",
+      "canonicalName": "YAGAMI TRI TÔN",
+      "customerCode": "KH000071",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI VỊ THANH",
+    "code": "KH000051",
+    "day": "THỨ 5",
+    "cell": "E6",
+    "dashboard": {
+      "customerCode": "KH000051",
+      "canonicalName": "YAGAMI VỊ THANH",
+      "rawName": "VỊ THANH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E6"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E6",
+      "rawName": "VỊ THANH",
+      "canonicalName": "YAGAMI VỊ THANH",
+      "customerCode": "KH000051",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI GIÁ RAI",
+    "code": "KH000079",
+    "day": "THỨ 6",
+    "cell": "F6",
+    "dashboard": {
+      "customerCode": "KH000079",
+      "canonicalName": "YAGAMI GIÁ RAI",
+      "rawName": "GIÁ RAI",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F6"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F6",
+      "rawName": "GIÁ RAI",
+      "canonicalName": "YAGAMI GIÁ RAI",
+      "customerCode": "KH000079",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI MỸ LUÔNG",
+    "code": "KH000030",
+    "day": "THỨ 7",
+    "cell": "G6",
+    "dashboard": {
+      "customerCode": "KH000030",
+      "canonicalName": "YAGAMI MỸ LUÔNG",
+      "rawName": "MỸ LUÔNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G12"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "G12",
+      "rawName": "MỸ LUÔNG",
+      "canonicalName": "YAGAMI MỸ LUÔNG",
+      "customerCode": "KH000030",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI ĐẠI HỌC",
+    "code": "KH000025",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I6",
+    "dashboard": {
+      "customerCode": "KH000025",
+      "canonicalName": "YAGAMI ĐẠI HỌC",
+      "rawName": "ĐẠI HỌC",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I6"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I6",
+      "rawName": "ĐẠI HỌC",
+      "canonicalName": "YAGAMI ĐẠI HỌC",
+      "customerCode": "KH000025",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TAM NÔNG",
+    "code": "KH000015",
+    "day": "THỨ 2",
+    "cell": "B7",
+    "dashboard": {
+      "customerCode": "KH000015",
+      "canonicalName": "YAGAMI TAM NÔNG",
+      "rawName": "TAM NÔNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B7"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B7",
+      "rawName": "TAM NÔNG",
+      "canonicalName": "YAGAMI TAM NÔNG",
+      "customerCode": "KH000015",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CÁI BÈ",
+    "code": "KH000003",
+    "day": "THỨ 3",
+    "cell": "C7",
+    "dashboard": {
+      "customerCode": "KH000003",
+      "canonicalName": "YAGAMI CÁI BÈ",
+      "rawName": "CÁI BÈ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C7"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C7",
+      "rawName": "CÁI BÈ",
+      "canonicalName": "YAGAMI CÁI BÈ",
+      "customerCode": "KH000003",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI THOẠI SƠN",
+    "code": "KH000078",
+    "day": "THỨ 4",
+    "cell": "D7",
+    "dashboard": {
+      "customerCode": "KH000078",
+      "canonicalName": "YAGAMI THOẠI SƠN",
+      "rawName": "THOẠI SƠN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D7"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D7",
+      "rawName": "THOẠI SƠN",
+      "canonicalName": "YAGAMI THOẠI SƠN",
+      "customerCode": "KH000078",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI THỚI LAI",
+    "code": "KH000070",
+    "day": "THỨ 5",
+    "cell": "E7",
+    "dashboard": {
+      "customerCode": "KH000070",
+      "canonicalName": "YAGAMI THỚI LAI",
+      "rawName": "THỚI LAI",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E7"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E7",
+      "rawName": "THỚI LAI",
+      "canonicalName": "YAGAMI THỚI LAI",
+      "customerCode": "KH000070",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI SÔNG ĐỐC",
+    "code": "KH000085",
+    "day": "THỨ 6",
+    "cell": "F7",
+    "dashboard": {
+      "customerCode": "KH000085",
+      "canonicalName": "YAGAMI SÔNG ĐỐC",
+      "rawName": "SÔNG ĐỐC",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F7"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F7",
+      "rawName": "SÔNG ĐỐC",
+      "canonicalName": "YAGAMI SÔNG ĐỐC",
+      "customerCode": "KH000085",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI LONG MỸ",
+    "code": "KH000016",
+    "day": "THỨ 7",
+    "cell": "G7",
+    "dashboard": {
+      "customerCode": "KH000016",
+      "canonicalName": "YAGAMI LONG MỸ",
+      "rawName": "LONG MỸ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G13"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "G13",
+      "rawName": "LONG MỸ",
+      "canonicalName": "YAGAMI LONG MỸ",
+      "customerCode": "KH000016",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "HAKIMI VL",
+    "code": "KH000043",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I7",
+    "dashboard": {
+      "customerCode": "KH000043",
+      "canonicalName": "HAKIMI VĨNH LONG",
+      "rawName": "HAKIMI VL",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I7"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I7",
+      "rawName": "HAKIMI VL",
+      "canonicalName": "HAKIMI VĨNH LONG",
+      "customerCode": "KH000043",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TÂN HƯNG",
+    "code": "KH000111",
+    "day": "THỨ 2",
+    "cell": "B8",
+    "dashboard": {
+      "customerCode": "KH000111",
+      "canonicalName": "YAGAMI TÂN HƯNG",
+      "rawName": "TÂN HƯNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B8"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B8",
+      "rawName": "TÂN HƯNG",
+      "canonicalName": "YAGAMI TÂN HƯNG",
+      "customerCode": "KH000111",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CAI LẬY",
+    "code": "KH000004",
+    "day": "THỨ 3",
+    "cell": "C8",
+    "dashboard": {
+      "customerCode": "KH000004",
+      "canonicalName": "YAGAMI CAI LẬY",
+      "rawName": "CAI LẬY",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C8"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C8",
+      "rawName": "CAI LẬY",
+      "canonicalName": "YAGAMI CAI LẬY",
+      "customerCode": "KH000004",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI NHÀ BÀNG",
+    "code": "KH000081",
+    "day": "THỨ 4",
+    "cell": "D8",
+    "dashboard": {
+      "customerCode": "KH000081",
+      "canonicalName": "YAGAMI NHÀ BÀNG",
+      "rawName": "NHÀ BÀNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D8"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D8",
+      "rawName": "NHÀ BÀNG",
+      "canonicalName": "YAGAMI NHÀ BÀNG",
+      "customerCode": "KH000081",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI MỘT NGÀN",
+    "code": "KH000149",
+    "day": "THỨ 5",
+    "cell": "E8",
+    "dashboard": {
+      "customerCode": "KH000149",
+      "canonicalName": "YAGAMI MỘT NGÀN",
+      "rawName": "MỘT NGÀN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E8"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E8",
+      "rawName": "MỘT NGÀN",
+      "canonicalName": "YAGAMI MỘT NGÀN",
+      "customerCode": "KH000149",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI ĐẦM DƠI",
+    "code": "KH000100",
+    "day": "THỨ 6",
+    "cell": "F8",
+    "dashboard": {
+      "customerCode": "KH000100",
+      "canonicalName": "YAGAMI ĐẦM DƠI",
+      "rawName": "ĐẦM DƠI",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F8"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F8",
+      "rawName": "ĐẦM DƠI",
+      "canonicalName": "YAGAMI ĐẦM DƠI",
+      "customerCode": "KH000100",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI NGÃ NĂM",
+    "code": "KH000017",
+    "day": "THỨ 7",
+    "cell": "G8",
+    "dashboard": {
+      "customerCode": "KH000017",
+      "canonicalName": "YAGAMI NGÃ NĂM",
+      "rawName": "NGÃ 5 SÓC TRĂNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G14"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "G14",
+      "rawName": "NGÃ 5 SÓC TRĂNG",
+      "canonicalName": "YAGAMI NGÃ NĂM",
+      "customerCode": "KH000017",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "XÉM NƯỚNG",
+    "code": "KH000189",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I8",
+    "dashboard": {
+      "customerCode": "KH000189",
+      "canonicalName": "XÉM NƯỚNG",
+      "rawName": "XÉM NƯỚNG",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I8"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I8",
+      "rawName": "XÉM NƯỚNG",
+      "canonicalName": "XÉM NƯỚNG",
+      "customerCode": "KH000189",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI VĨNH HƯNG",
+    "code": "KH000122",
+    "day": "THỨ 2",
+    "cell": "B9",
+    "dashboard": {
+      "customerCode": "KH000122",
+      "canonicalName": "YAGAMI VĨNH HƯNG",
+      "rawName": "VĨNH HƯNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B9"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B9",
+      "rawName": "VĨNH HƯNG",
+      "canonicalName": "YAGAMI VĨNH HƯNG",
+      "customerCode": "KH000122",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI MỸ THO",
+    "code": "KH000049",
+    "day": "THỨ 3",
+    "cell": "C9",
+    "dashboard": {
+      "customerCode": "KH000049",
+      "canonicalName": "YAGAMI MỸ THO",
+      "rawName": "MỸ THO",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C9"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C9",
+      "rawName": "MỸ THO",
+      "canonicalName": "YAGAMI MỸ THO",
+      "customerCode": "KH000049",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI HÒN ĐẤT",
+    "code": "KH000084",
+    "day": "THỨ 4",
+    "cell": "D9",
+    "dashboard": {
+      "customerCode": "KH000084",
+      "canonicalName": "YAGAMI HÒN ĐẤT",
+      "rawName": "HÒN ĐẤT",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D9"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D9",
+      "rawName": "HÒN ĐẤT",
+      "canonicalName": "YAGAMI HÒN ĐẤT",
+      "customerCode": "KH000084",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TRUNG AN",
+    "code": "KH000154",
+    "day": "THỨ 5",
+    "cell": "E9",
+    "dashboard": {
+      "customerCode": "KH000154",
+      "canonicalName": "YAGAMI TRUNG AN",
+      "rawName": "TRUNG AN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E9"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E9",
+      "rawName": "TRUNG AN",
+      "canonicalName": "YAGAMI TRUNG AN",
+      "customerCode": "KH000154",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI THỚI BÌNH",
+    "code": "KH000150",
+    "day": "THỨ 6",
+    "cell": "F9",
+    "dashboard": {
+      "customerCode": "KH000150",
+      "canonicalName": "YAGAMI THỚI BÌNH",
+      "rawName": "THỚI BÌNH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F9"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F9",
+      "rawName": "THỚI BÌNH",
+      "canonicalName": "YAGAMI THỚI BÌNH",
+      "customerCode": "KH000150",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI PHÚ LỘC",
+    "code": "KH000209",
+    "day": "THỨ 7",
+    "cell": "G9",
+    "dashboard": {
+      "customerCode": "KH000209",
+      "canonicalName": "YAGAMI PHÚ LỘC",
+      "rawName": "PHÚ LỘC",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G15"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "G15",
+      "rawName": "PHÚ LỘC",
+      "canonicalName": "YAGAMI PHÚ LỘC",
+      "customerCode": "KH000209",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI ÔNG BẦU",
+    "code": "KH000172",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I9",
+    "dashboard": {
+      "customerCode": "KH000172",
+      "canonicalName": "YAGAMI ÔNG BẦU",
+      "rawName": "ÔNG BẦU",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I9"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I9",
+      "rawName": "ÔNG BẦU",
+      "canonicalName": "YAGAMI ÔNG BẦU",
+      "customerCode": "KH000172",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI AN PHONG",
+    "code": "KH000144",
+    "day": "THỨ 2",
+    "cell": "B10",
+    "dashboard": {
+      "customerCode": "KH000144",
+      "canonicalName": "YAGAMI AN PHONG",
+      "rawName": "AN PHONG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B10"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B10",
+      "rawName": "AN PHONG",
+      "canonicalName": "YAGAMI AN PHONG",
+      "customerCode": "KH000144",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CHỢ GẠO",
+    "code": "KH000094",
+    "day": "THỨ 3",
+    "cell": "C10",
+    "dashboard": {
+      "customerCode": "KH000094",
+      "canonicalName": "YAGAMI CHỢ GẠO",
+      "rawName": "CHỢ GẠO",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C10"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C10",
+      "rawName": "CHỢ GẠO",
+      "canonicalName": "YAGAMI CHỢ GẠO",
+      "customerCode": "KH000094",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI AN CHÂU",
+    "code": "KH000090",
+    "day": "THỨ 4",
+    "cell": "D10",
+    "dashboard": {
+      "customerCode": "KH000090",
+      "canonicalName": "YAGAMI AN CHÂU",
+      "rawName": "AN CHÂU",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D10"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D10",
+      "rawName": "AN CHÂU",
+      "canonicalName": "YAGAMI AN CHÂU",
+      "customerCode": "KH000090",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI Ô MÔN",
+    "code": "KH000163",
+    "day": "THỨ 5",
+    "cell": "E10",
+    "dashboard": {
+      "customerCode": "KH000163",
+      "canonicalName": "YAGAMI Ô MÔN",
+      "rawName": "Ô MÔN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E10"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E10",
+      "rawName": "Ô MÔN",
+      "canonicalName": "YAGAMI Ô MÔN",
+      "customerCode": "KH000163",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI NGAN DỪA",
+    "code": "KH000165",
+    "day": "THỨ 6",
+    "cell": "F10",
+    "dashboard": {
+      "customerCode": "KH000165",
+      "canonicalName": "YAGAMI NGAN DỪA",
+      "rawName": "NGAN DỪA",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F10"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F10",
+      "rawName": "NGAN DỪA",
+      "canonicalName": "YAGAMI NGAN DỪA",
+      "customerCode": "KH000165",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI HÒA BÌNH",
+    "code": "KH000089",
+    "day": "THỨ 7",
+    "cell": "G10",
+    "dashboard": {
+      "customerCode": "KH000089",
+      "canonicalName": "YAGAMI HÒA BÌNH",
+      "rawName": "HÒA BÌNH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G16"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "G16",
+      "rawName": "HÒA BÌNH",
+      "canonicalName": "YAGAMI HÒA BÌNH",
+      "customerCode": "KH000089",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TÂN BÌNH",
+    "code": "KH000009",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I10",
+    "dashboard": {
+      "customerCode": "KH000009",
+      "canonicalName": "YAGAMI TÂN BÌNH",
+      "rawName": "TÂN BÌNH",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I10"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I10",
+      "rawName": "TÂN BÌNH",
+      "canonicalName": "YAGAMI TÂN BÌNH",
+      "customerCode": "KH000009",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI BÌNH MINH",
+    "code": "KH000124",
+    "day": "THỨ 2",
+    "cell": "B11",
+    "dashboard": {
+      "customerCode": "KH000124",
+      "canonicalName": "YAGAMI BÌNH MINH",
+      "rawName": "BÌNH MINH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B11"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B11",
+      "rawName": "BÌNH MINH",
+      "canonicalName": "YAGAMI BÌNH MINH",
+      "customerCode": "KH000124",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI VĨNH BÌNH (GCT)",
+    "code": "KH000151",
+    "day": "THỨ 3",
+    "cell": "C11",
+    "dashboard": {
+      "customerCode": "KH000151",
+      "canonicalName": "YAGAMI VĨNH BÌNH (GCT)",
+      "rawName": "VĨNH BÌNH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C11"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C11",
+      "rawName": "VĨNH BÌNH",
+      "canonicalName": "YAGAMI VĨNH BÌNH (GCT)",
+      "customerCode": "KH000151",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TÂN HIỆP",
+    "code": "KH000091",
+    "day": "THỨ 4",
+    "cell": "D11",
+    "dashboard": {
+      "customerCode": "KH000091",
+      "canonicalName": "YAGAMI TÂN HIỆP",
+      "rawName": "TÂN HIỆP",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D11"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D11",
+      "rawName": "TÂN HIỆP",
+      "canonicalName": "YAGAMI TÂN HIỆP",
+      "customerCode": "KH000091",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI NÀNG MAU",
+    "code": "KH000093",
+    "day": "THỨ 5",
+    "cell": "E11",
+    "dashboard": {
+      "customerCode": "KH000093",
+      "canonicalName": "YAGAMI NÀNG MAU",
+      "rawName": "NÀNG MAU",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E11"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E11",
+      "rawName": "NÀNG MAU",
+      "canonicalName": "YAGAMI NÀNG MAU",
+      "customerCode": "KH000093",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CÁI NƯỚC",
+    "code": "KH000143",
+    "day": "THỨ 6",
+    "cell": "F11",
+    "dashboard": {
+      "customerCode": "KH000143",
+      "canonicalName": "YAGAMI CÁI NƯỚC",
+      "rawName": "CÁI NƯỚC",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F11"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F11",
+      "rawName": "CÁI NƯỚC",
+      "canonicalName": "YAGAMI CÁI NƯỚC",
+      "customerCode": "KH000143",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI BẠC LIÊU",
+    "code": "KH000193",
+    "day": "THỨ 7",
+    "cell": "G11",
+    "dashboard": {
+      "customerCode": "KH000193",
+      "canonicalName": "YAGAMI BẠC LIÊU",
+      "rawName": "BẠC LIÊU",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G17"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "G17",
+      "rawName": "BẠC LIÊU",
+      "canonicalName": "YAGAMI BẠC LIÊU",
+      "customerCode": "KH000193",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TÂN THÀNH",
+    "code": "KH000186",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I11",
+    "dashboard": {
+      "customerCode": "KH000186",
+      "canonicalName": "YAGAMI NGÃ NĂM - TÂN THÀNH",
+      "rawName": "TÂN THÀNH",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I11"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I11",
+      "rawName": "TÂN THÀNH",
+      "canonicalName": "YAGAMI NGÃ NĂM - TÂN THÀNH",
+      "customerCode": "KH000186",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI BÌNH TÂN - VL",
+    "code": "KH000136",
+    "day": "THỨ 2",
+    "cell": "B12",
+    "dashboard": {
+      "customerCode": "KH000136",
+      "canonicalName": "YAGAMI BÌNH TÂN - VL",
+      "rawName": "BÌNH TÂN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B12"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B12",
+      "rawName": "BÌNH TÂN",
+      "canonicalName": "YAGAMI BÌNH TÂN - VL",
+      "customerCode": "KH000136",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI GÒ CÔNG",
+    "code": "KH000160",
+    "day": "THỨ 3",
+    "cell": "C12",
+    "dashboard": {
+      "customerCode": "KH000160",
+      "canonicalName": "YAGAMI GÒ CÔNG",
+      "rawName": "GÒ CÔNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C12"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C12",
+      "rawName": "GÒ CÔNG",
+      "canonicalName": "YAGAMI GÒ CÔNG",
+      "customerCode": "KH000160",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI PHÚ HÒA",
+    "code": "KH000101",
+    "day": "THỨ 4",
+    "cell": "D12",
+    "dashboard": {
+      "customerCode": "KH000101",
+      "canonicalName": "YAGAMI PHÚ HÒA - AN GIANG",
+      "rawName": "PHÚ HÒA",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D12"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D12",
+      "rawName": "PHÚ HÒA",
+      "canonicalName": "YAGAMI PHÚ HÒA - AN GIANG",
+      "customerCode": "KH000101",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI PHONG ĐIỀN",
+    "code": "KH000108",
+    "day": "THỨ 5",
+    "cell": "E12",
+    "dashboard": {
+      "customerCode": "KH000108",
+      "canonicalName": "YAGAMI PHONG ĐIỀN",
+      "rawName": "PHONG ĐIỀN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E12"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E12",
+      "rawName": "PHONG ĐIỀN",
+      "canonicalName": "YAGAMI PHONG ĐIỀN",
+      "customerCode": "KH000108",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI AN BIÊN",
+    "code": "KH000069",
+    "day": "THỨ 6",
+    "cell": "F12",
+    "dashboard": {
+      "customerCode": "KH000069",
+      "canonicalName": "YAGAMI AN BIÊN",
+      "rawName": "AN BIÊN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F12"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F12",
+      "rawName": "AN BIÊN",
+      "canonicalName": "YAGAMI AN BIÊN",
+      "customerCode": "KH000069",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CHỢ VÀM",
+    "code": "KH000213",
+    "day": "THỨ 7",
+    "cell": "G12",
+    "dashboard": {
+      "customerCode": "KH000213",
+      "canonicalName": "YAGAMI CHỢ VÀM",
+      "rawName": "CHỢ VÀM",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G18"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "G18",
+      "rawName": "CHỢ VÀM",
+      "canonicalName": "YAGAMI CHỢ VÀM",
+      "customerCode": "KH000213",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI PHÚ QUỐC",
+    "code": "KH000110",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I12",
+    "dashboard": {
+      "customerCode": "KH000110",
+      "canonicalName": "YAGAMI PHÚ QUỐC",
+      "rawName": "PHÚ QUỐC",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I12"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I12",
+      "rawName": "PHÚ QUỐC",
+      "canonicalName": "YAGAMI PHÚ QUỐC",
+      "customerCode": "KH000110",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TAM BÌNH",
+    "code": "KH000139",
+    "day": "THỨ 2",
+    "cell": "B13",
+    "dashboard": {
+      "customerCode": "KH000139",
+      "canonicalName": "YAGAMI TAM BÌNH",
+      "rawName": "TAM BÌNH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B13"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B13",
+      "rawName": "TAM BÌNH",
+      "canonicalName": "YAGAMI TAM BÌNH",
+      "customerCode": "KH000139",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CẦN ĐƯỚC",
+    "code": "KH000115",
+    "day": "THỨ 3",
+    "cell": "C13",
+    "dashboard": {
+      "customerCode": "KH000115",
+      "canonicalName": "YAGAMI CẦN ĐƯỚC",
+      "rawName": "CẦN ĐƯỚC",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C14"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C14",
+      "rawName": "CẦN ĐƯỚC",
+      "canonicalName": "YAGAMI CẦN ĐƯỚC",
+      "customerCode": "KH000115",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI AN PHÚ",
+    "code": "KH000113",
+    "day": "THỨ 4",
+    "cell": "D13",
+    "dashboard": {
+      "customerCode": "KH000113",
+      "canonicalName": "YAGAMI AN PHÚ",
+      "rawName": "AN PHÚ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D13"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D13",
+      "rawName": "AN PHÚ",
+      "canonicalName": "YAGAMI AN PHÚ",
+      "customerCode": "KH000113",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TIỂU CẦN",
+    "code": "KH000086",
+    "day": "THỨ 5",
+    "cell": "E13",
+    "dashboard": {
+      "customerCode": "KH000086",
+      "canonicalName": "YAGAMI TIỂU CẦN",
+      "rawName": "TIÊU CẦN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E13"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E13",
+      "rawName": "TIỂU CẦN",
+      "canonicalName": "YAGAMI TIỂU CẦN",
+      "customerCode": "KH000086",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI VĨNH THUẬN",
+    "code": "KH000169",
+    "day": "THỨ 6",
+    "cell": "F13",
+    "dashboard": {
+      "customerCode": "KH000169",
+      "canonicalName": "YAGAMI VĨNH THUẬN",
+      "rawName": "VĨNH THUẬN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F13"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F13",
+      "rawName": "VĨNH THUẬN",
+      "canonicalName": "YAGAMI VĨNH THUẬN",
+      "customerCode": "KH000169",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TÂN CHÂU - AG",
+    "code": "KH000133",
+    "day": "THỨ 7",
+    "cell": "G13",
+    "dashboard": {
+      "customerCode": "KH000133",
+      "canonicalName": "YAGAMI TÂN CHÂU - AG",
+      "rawName": "TÂN CHÂU - AG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C21"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "C21",
+      "rawName": "TÂN CHÂU - AG",
+      "canonicalName": "YAGAMI TÂN CHÂU - AG",
+      "customerCode": "KH000133",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI CAO LÃNH",
+    "code": "KH000001",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I13",
+    "dashboard": {
+      "customerCode": "KH000001",
+      "canonicalName": "YAGAMI CAO LÃNH",
+      "rawName": "CAO LÃNH",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I13"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I13",
+      "rawName": "CAO LÃNH",
+      "canonicalName": "YAGAMI CAO LÃNH",
+      "customerCode": "KH000001",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI VĨNH LONG",
+    "code": "KH000114",
+    "day": "THỨ 2",
+    "cell": "B14",
+    "dashboard": {
+      "customerCode": "KH000114",
+      "canonicalName": "YAGAMI VĨNH LONG",
+      "rawName": "VĨNH LONG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B14"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B14",
+      "rawName": "VĨNH LONG",
+      "canonicalName": "YAGAMI VĨNH LONG",
+      "customerCode": "KH000114",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TÂN AN",
+    "code": "KH000006",
+    "day": "THỨ 3",
+    "cell": "C14",
+    "dashboard": {
+      "customerCode": "KH000006",
+      "canonicalName": "YAGAMI TÂN AN",
+      "rawName": "TÂN AN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C15"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C15",
+      "rawName": "TÂN AN",
+      "canonicalName": "YAGAMI TÂN AN",
+      "customerCode": "KH000006",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CHÂU PHÚ",
+    "code": "KH000117",
+    "day": "THỨ 4",
+    "cell": "D14",
+    "dashboard": {
+      "customerCode": "KH000117",
+      "canonicalName": "YAGAMI CHÂU PHÚ",
+      "rawName": "CHÂU PHÚ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D14"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D14",
+      "rawName": "CHÂU PHÚ",
+      "canonicalName": "YAGAMI CHÂU PHÚ",
+      "customerCode": "KH000117",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TRÀ ÔN",
+    "code": "KH000047",
+    "day": "THỨ 5",
+    "cell": "E14",
+    "dashboard": {
+      "customerCode": "KH000047",
+      "canonicalName": "YAGAMI TRÀ ÔN",
+      "rawName": "TRÀ ÔN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E14"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E14",
+      "rawName": "TRÀ ÔN",
+      "canonicalName": "YAGAMI TRÀ ÔN",
+      "customerCode": "KH000047",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI NGÃ 7 - HẬU GIANG",
+    "code": "KH000032",
+    "day": "THỨ 6",
+    "cell": "F14",
+    "dashboard": {
+      "customerCode": "KH000032",
+      "canonicalName": "YAGAMI NGÃ 7 HẬU GIANG",
+      "rawName": "NGÃ 7",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F14"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F14",
+      "rawName": "NGÃ 7",
+      "canonicalName": "YAGAMI NGÃ 7 HẬU GIANG",
+      "customerCode": "KH000032",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "CHIBA TÂN CHÂU",
+    "code": "KH000216",
+    "day": "THỨ 7",
+    "cell": "G14",
+    "dashboard": {
+      "customerCode": "KH000216",
+      "canonicalName": "CHIBA TÂN CHÂU",
+      "rawName": "CHIBA TÂN CHÂU",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C20"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": "C20",
+      "rawName": "CHIBA TÂN CHÂU",
+      "canonicalName": "CHIBA TÂN CHÂU",
+      "customerCode": "KH000216",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "CHIBA CAO LÃNH",
+    "code": "KH000198",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I14",
+    "dashboard": {
+      "customerCode": "KH000198",
+      "canonicalName": "CHIBA CAO LÃNH",
+      "rawName": "CHIBA CAO LÃNH",
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "sourceCell": "I14"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "GỬI XE NGOÀI",
+      "sourceCell": "I14",
+      "rawName": "CHIBA CAO LÃNH",
+      "canonicalName": "CHIBA CAO LÃNH",
+      "customerCode": "KH000198",
+      "status": "ACTIVE",
+      "routeType": "EXTERNAL_VEHICLE",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI KẾ SÁCH",
+    "code": "KH000187",
+    "day": "THỨ 2",
+    "cell": "B15",
+    "dashboard": {
+      "customerCode": "KH000187",
+      "canonicalName": "YAGAMI KẾ SÁCH",
+      "rawName": "KẾ SÁCH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B15"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B15",
+      "rawName": "KẾ SÁCH",
+      "canonicalName": "YAGAMI KẾ SÁCH",
+      "customerCode": "KH000187",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TÂN HƯƠNG",
+    "code": "KH000183",
+    "day": "THỨ 3",
+    "cell": "C15",
+    "dashboard": {
+      "customerCode": "KH000183",
+      "canonicalName": "YAGAMI TÂN HƯƠNG",
+      "rawName": "TÂN HƯƠNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C16"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C16",
+      "rawName": "TÂN HƯƠNG",
+      "canonicalName": "YAGAMI TÂN HƯƠNG",
+      "customerCode": "KH000183",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI QUỐC THÁI",
+    "code": "KH000118",
+    "day": "THỨ 4",
+    "cell": "D15",
+    "dashboard": {
+      "customerCode": "KH000118",
+      "canonicalName": "YAGAMI QUỐC THÁI",
+      "rawName": "QUỐC THÁI",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D15"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D15",
+      "rawName": "QUỐC THÁI",
+      "canonicalName": "YAGAMI QUỐC THÁI",
+      "customerCode": "KH000118",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "KHO TỔNG TRÀ VINH",
+    "code": "KH000068",
+    "day": "THỨ 5",
+    "cell": "E15",
+    "dashboard": {
+      "customerCode": "KH000068",
+      "canonicalName": "Kho Tổng Trà Vinh",
+      "rawName": "KHO TRÀ VINH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E15"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E15",
+      "rawName": "KHO TRÀ VINH",
+      "canonicalName": "Kho Tổng Trà Vinh",
+      "customerCode": "KH000068",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CÁI TẮC",
+    "code": "KH000077",
+    "day": "THỨ 6",
+    "cell": "F15",
+    "dashboard": {
+      "customerCode": "KH000077",
+      "canonicalName": "YAGAMI CÁI TẮC",
+      "rawName": "CÁI TẮC",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F15"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F15",
+      "rawName": "CÁI TẮC",
+      "canonicalName": "YAGAMI CÁI TẮC",
+      "customerCode": "KH000077",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CÁI TÀU THƯỢNG",
+    "code": "KH000232",
+    "day": "THỨ 7",
+    "cell": "G15",
+    "dashboard": {
+      "customerCode": "KH000232",
+      "canonicalName": "YAGAMI CÁI TÀU THƯỢNG",
+      "rawName": "YAGAMI CÁI TÀU THƯỢNG",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "sourceCell": null,
+      "rawName": "CÁI TÀU THƯỢNG",
+      "canonicalName": "YAGAMI CÁI TÀU THƯỢNG",
+      "customerCode": "KH000232",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI MỸ NGÃI",
+    "code": "KH000247",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I15",
+    "dashboard": null,
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI MÁI DẦM",
+    "code": "KH000161",
+    "day": "THỨ 2",
+    "cell": "B16",
+    "dashboard": {
+      "customerCode": "KH000161",
+      "canonicalName": "YAGAMI MÁI DẦM",
+      "rawName": "MÁI DẦM",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B16"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B16",
+      "rawName": "MÁI DẦM",
+      "canonicalName": "YAGAMI MÁI DẦM",
+      "customerCode": "KH000161",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CHỢ LÁCH",
+    "code": "KH000002",
+    "day": "THỨ 3",
+    "cell": "C16",
+    "dashboard": {
+      "customerCode": "KH000002",
+      "canonicalName": "YAGAMI CHỢ LÁCH - BẾN TRE",
+      "rawName": "CHỢ LÁCH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C17"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C17",
+      "rawName": "CHỢ LÁCH",
+      "canonicalName": "YAGAMI CHỢ LÁCH - BẾN TRE",
+      "customerCode": "KH000002",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI GÒ QUAO",
+    "code": "KH000127",
+    "day": "THỨ 4",
+    "cell": "D16",
+    "dashboard": {
+      "customerCode": "KH000127",
+      "canonicalName": "YAGAMI GÒ QUAO",
+      "rawName": "GÒ QUAO",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D16"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D16",
+      "rawName": "GÒ QUAO",
+      "canonicalName": "YAGAMI GÒ QUAO",
+      "customerCode": "KH000127",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TP. CẦN THƠ",
+    "code": "KH000204",
+    "day": "THỨ 5",
+    "cell": "E16",
+    "dashboard": {
+      "customerCode": "KH000204",
+      "canonicalName": "YAGAMI TP.CẦN THƠ",
+      "rawName": "TP CẦN THƠ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "E16"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E16",
+      "rawName": "TP CẦN THƠ",
+      "canonicalName": "YAGAMI TP.CẦN THƠ",
+      "customerCode": "KH000204",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CHÂU THÀNH-SÓC TRĂNG",
+    "code": "KH000141",
+    "day": "THỨ 6",
+    "cell": "F16",
+    "dashboard": {
+      "customerCode": "KH000141",
+      "canonicalName": "YAGAMI CHÂU THÀNH - SÓC TRĂNG",
+      "rawName": "CHÂU THÀNH - ST",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F16"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F16",
+      "rawName": "CHÂU THÀNH - ST",
+      "canonicalName": "YAGAMI CHÂU THÀNH - SÓC TRĂNG",
+      "customerCode": "KH000141",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI KINH CÙNG",
+    "code": "KH000238",
+    "day": "THỨ 7",
+    "cell": "G16",
+    "dashboard": {
+      "customerCode": "KH000238",
+      "canonicalName": "YAGAMI KINH CÙNG",
+      "rawName": "YAGAMI KINH CÙNG",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": null
+  },
+  {
+    "name": "NGƯU ĐÌNH",
+    "code": "KH000234",
+    "day": "GỬI XE NGOÀI",
+    "cell": "I16",
+    "dashboard": {
+      "customerCode": "KH000234",
+      "canonicalName": "NGƯU ĐÌNH SA ĐÉC",
+      "rawName": "NGƯU ĐÌNH SA ĐÉC",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI NGÃ 6",
+    "code": "KH000170",
+    "day": "THỨ 2",
+    "cell": "B17",
+    "dashboard": {
+      "customerCode": "KH000170",
+      "canonicalName": "YAGAMI NGÃ SÁU",
+      "rawName": "NGÃ 6",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B17"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B17",
+      "rawName": "NGÃ 6",
+      "canonicalName": "YAGAMI NGÃ SÁU",
+      "customerCode": "KH000170",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI GIỒNG TRÔM",
+    "code": "KH000214",
+    "day": "THỨ 3",
+    "cell": "C17",
+    "dashboard": {
+      "customerCode": "KH000214",
+      "canonicalName": "YAGAMI GIỒNG TRÔM",
+      "rawName": "GIỒNG TRÔM",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C18"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C18",
+      "rawName": "GIỒNG TRÔM",
+      "canonicalName": "YAGAMI GIỒNG TRÔM",
+      "customerCode": "KH000214",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI GIỒNG RIỀNG",
+    "code": "KH000138",
+    "day": "THỨ 4",
+    "cell": "D17",
+    "dashboard": {
+      "customerCode": "KH000138",
+      "canonicalName": "YAGAMI GIỒNG RIỀNG",
+      "rawName": "GIỒNG RIỀNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D17"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D17",
+      "rawName": "GIỒNG RIỀNG",
+      "canonicalName": "YAGAMI GIỒNG RIỀNG",
+      "customerCode": "KH000138",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI VỊ THANH 2",
+    "code": "KH000235",
+    "day": "THỨ 5",
+    "cell": "E17",
+    "dashboard": {
+      "customerCode": "KH000235",
+      "canonicalName": "YAGAMI VỊ THANH 2",
+      "rawName": "YAGAMI VỊ THANH 2",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 5",
+      "sourceCell": "E6-new",
+      "rawName": "VỊ THANH 2",
+      "canonicalName": "YAGAMI VỊ THANH 2",
+      "customerCode": "KH000235",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Chi nhánh mới khai trương; Anh Khoa xác nhận có trong lịch xe Thứ 5 ngày 2026-09-24."
+    }
+  },
+  {
+    "name": "YAGAMI TRẦN VĂN THỜI",
+    "code": "KH000180",
+    "day": "THỨ 6",
+    "cell": "F17",
+    "dashboard": {
+      "customerCode": "KH000180",
+      "canonicalName": "YAGAMI TRẦN VĂN THỜI",
+      "rawName": "TRẦN VĂN THỜI",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F17"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F17",
+      "rawName": "TRẦN VĂN THỜI",
+      "canonicalName": "YAGAMI TRẦN VĂN THỜI",
+      "customerCode": "KH000180",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI LONG PHÚ",
+    "code": "KH000197",
+    "day": "THỨ 2",
+    "cell": "B18",
+    "dashboard": {
+      "customerCode": "KH000197",
+      "canonicalName": "YAGAMI LONG PHÚ",
+      "rawName": "LONG PHÚ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B18"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B18",
+      "rawName": "LONG PHÚ",
+      "canonicalName": "YAGAMI LONG PHÚ",
+      "customerCode": "KH000197",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI GIA THUẬN",
+    "code": "KH000223",
+    "day": "THỨ 3",
+    "cell": "C18",
+    "dashboard": {
+      "customerCode": "KH000223",
+      "canonicalName": "YAGAMI GIA THUẬN",
+      "rawName": "GIA THUẬN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C22"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C22",
+      "rawName": "GIA THUẬN",
+      "canonicalName": "YAGAMI GIA THUẬN",
+      "customerCode": "KH000223",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI RẠCH SỎI",
+    "code": "KH000145",
+    "day": "THỨ 4",
+    "cell": "D18",
+    "dashboard": {
+      "customerCode": "KH000145",
+      "canonicalName": "YAGAMI RẠCH SỎI",
+      "rawName": "RẠCH SỎI",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D18"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D18",
+      "rawName": "RẠCH SỎI",
+      "canonicalName": "YAGAMI RẠCH SỎI",
+      "customerCode": "KH000145",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI SÓC VEN",
+    "code": "KH000252",
+    "day": "THỨ 5",
+    "cell": "E18",
+    "dashboard": null,
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI TT. THỨ 11",
+    "code": "KH000202",
+    "day": "THỨ 6",
+    "cell": "F18",
+    "dashboard": {
+      "customerCode": "KH000202",
+      "canonicalName": "YAGAMI TT. THỨ 11",
+      "rawName": "T.T THỨ 11",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F18"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F18",
+      "rawName": "T.T THỨ 11",
+      "canonicalName": "YAGAMI TT. THỨ 11",
+      "customerCode": "KH000202",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI VĨNH CHÂU",
+    "code": "KH000074",
+    "day": "THỨ 2",
+    "cell": "B19",
+    "dashboard": {
+      "customerCode": "KH000074",
+      "canonicalName": "YAGAMI VĨNH CHÂU",
+      "rawName": "VĨNH CHÂU",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B19"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B19",
+      "rawName": "VĨNH CHÂU",
+      "canonicalName": "YAGAMI VĨNH CHÂU",
+      "customerCode": "KH000074",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI MỎ CÀY BẮC",
+    "code": "KH000227",
+    "day": "THỨ 3",
+    "cell": "C19",
+    "dashboard": {
+      "customerCode": "KH000227",
+      "canonicalName": "YAGAMI MỎ CÀY BẮC",
+      "rawName": "YAGAMI MỎ CÀY BẮC",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": null,
+      "rawName": "MỎ CÀY BẮC",
+      "canonicalName": "YAGAMI MỎ CÀY BẮC",
+      "customerCode": "KH000227",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI HÀ TIÊN",
+    "code": "KH000146",
+    "day": "THỨ 4",
+    "cell": "D19",
+    "dashboard": {
+      "customerCode": "KH000146",
+      "canonicalName": "YAGAMI HÀ TIÊN",
+      "rawName": "HÀ TIÊN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D19"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D19",
+      "rawName": "HÀ TIÊN",
+      "canonicalName": "YAGAMI HÀ TIÊN",
+      "customerCode": "KH000146",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TẮC VÂN",
+    "code": "KH000176",
+    "day": "THỨ 6",
+    "cell": "F19",
+    "dashboard": {
+      "customerCode": "KH000176",
+      "canonicalName": "YAGAMI TẮC VÂN",
+      "rawName": "TẮC VÂN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F19"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F19",
+      "rawName": "TẮC VÂN",
+      "canonicalName": "YAGAMI TẮC VÂN",
+      "customerCode": "KH000176",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI TRẦN ĐỀ",
+    "code": "KH000105",
+    "day": "THỨ 2",
+    "cell": "B20",
+    "dashboard": {
+      "customerCode": "KH000105",
+      "canonicalName": "YAGAMI TRẦN ĐỀ",
+      "rawName": "TRẦN ĐỀ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B20"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B20",
+      "rawName": "TRẦN ĐỀ",
+      "canonicalName": "YAGAMI TRẦN ĐỀ",
+      "customerCode": "KH000105",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI VĨNH KIM",
+    "code": "KH000233",
+    "day": "THỨ 3",
+    "cell": "C20",
+    "dashboard": {
+      "customerCode": "KH000233",
+      "canonicalName": "YAGAMI VĨNH KIM",
+      "rawName": "YAGAMI VĨNH KIM",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": null,
+      "rawName": "VĨNH KIM",
+      "canonicalName": "YAGAMI VĨNH KIM",
+      "customerCode": "KH000233",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI VĨNH THẠNH",
+    "code": "KH000147",
+    "day": "THỨ 4",
+    "cell": "D20",
+    "dashboard": {
+      "customerCode": "KH000147",
+      "canonicalName": "YAGAMI VĨNH THẠNH",
+      "rawName": "VĨNH THẠNH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D20"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D20",
+      "rawName": "VĨNH THẠNH",
+      "canonicalName": "YAGAMI VĨNH THẠNH",
+      "customerCode": "KH000147",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI H. HỮU NGHĨA",
+    "code": "KH000191",
+    "day": "THỨ 6",
+    "cell": "F20",
+    "dashboard": {
+      "customerCode": "KH000191",
+      "canonicalName": "YAGAMI HUỲNH HỮU NGHĨA",
+      "rawName": "H.HỮU NGHĨA",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F20"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F20",
+      "rawName": "HUỲNH HỮU NGHĨA",
+      "canonicalName": "YAGAMI HUỲNH HỮU NGHĨA",
+      "customerCode": "KH000191",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI AN THẠNH",
+    "code": "KH000205",
+    "day": "THỨ 2",
+    "cell": "B21",
+    "dashboard": {
+      "customerCode": "KH000205",
+      "canonicalName": "YAGAMI AN THẠNH",
+      "rawName": "AN THẠNH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "B21"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": "B21",
+      "rawName": "AN THẠNH",
+      "canonicalName": "YAGAMI AN THẠNH",
+      "customerCode": "KH000205",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "CHIBA PHƯỚC THIỀN",
+    "code": "KH000222",
+    "day": "THỨ 3",
+    "cell": "C21",
+    "dashboard": {
+      "customerCode": "KH000222",
+      "canonicalName": "CHIBA PHƯỚC THIỀN",
+      "rawName": "CHIBA PHƯỚC THIỀN",
+      "warehouse": "BINH_DUONG",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": null,
+      "rawName": "CHIBA PHƯỚC THIỀN",
+      "canonicalName": "CHIBA PHƯỚC THIỀN",
+      "customerCode": "KH000222",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Moved from THỨ 7 to THỨ 3 per Anh Khoa confirmation on 2026-09-09; effective for morning reports."
+    }
+  },
+  {
+    "name": "YAGAMI CHI LĂNG",
+    "code": "KH000164",
+    "day": "THỨ 4",
+    "cell": "D21",
+    "dashboard": {
+      "customerCode": "KH000164",
+      "canonicalName": "YAGAMI CHI LĂNG",
+      "rawName": "CHI LĂNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D21"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D21",
+      "rawName": "CHI LĂNG",
+      "canonicalName": "YAGAMI CHI LĂNG",
+      "customerCode": "KH000164",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI THUẬN HÒA (PHÚ TÂM)",
+    "code": "KH000206",
+    "day": "THỨ 6",
+    "cell": "F21",
+    "dashboard": {
+      "customerCode": "KH000206",
+      "canonicalName": "YAGAMI PHÚ TÂM",
+      "rawName": "PHÚ TÂM",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F21"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F21",
+      "rawName": "PHÚ TÂM",
+      "canonicalName": "YAGAMI PHÚ TÂM",
+      "customerCode": "KH000206",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI L.HỘI THƯỢNG",
+    "code": "KH000229",
+    "day": "THỨ 2",
+    "cell": "B22",
+    "dashboard": {
+      "customerCode": "KH000229",
+      "canonicalName": "YAGAMI LỊCH HỘI THƯỢNG",
+      "rawName": "YAGAMI LỊCH HỘI THƯỢNG",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": null,
+      "rawName": "LỊCH HỘI THƯỢNG",
+      "canonicalName": "YAGAMI LỊCH HỘI THƯỢNG",
+      "customerCode": "KH000229",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI PHƯỚC THIỀN",
+    "code": "KH000221",
+    "day": "THỨ 3",
+    "cell": "C22",
+    "dashboard": {
+      "customerCode": "KH000221",
+      "canonicalName": "YAGAMI PHƯỚC THIỀN",
+      "rawName": "YAGAMI PHƯỚC THIỀN",
+      "warehouse": "BINH_DUONG",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": null,
+      "rawName": "YAGAMI PHƯỚC THIỀN",
+      "canonicalName": "YAGAMI PHƯỚC THIỀN",
+      "customerCode": "KH000221",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Moved from THỨ 7 to THỨ 3 per Anh Khoa confirmation on 2026-09-09; effective for morning reports."
+    }
+  },
+  {
+    "name": "YAGAMI CẦN ĐĂNG",
+    "code": "KH000175",
+    "day": "THỨ 4",
+    "cell": "D22",
+    "dashboard": {
+      "customerCode": "KH000175",
+      "canonicalName": "YAGAMI CẦN ĐĂNG",
+      "rawName": "CẦN ĐĂNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D22"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D22",
+      "rawName": "CẦN ĐĂNG",
+      "canonicalName": "YAGAMI CẦN ĐĂNG",
+      "customerCode": "KH000175",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI CÂY DƯƠNG",
+    "code": "KH000218",
+    "day": "THỨ 6",
+    "cell": "F22",
+    "dashboard": {
+      "customerCode": "KH000218",
+      "canonicalName": "YAGAMI CÂY DƯƠNG",
+      "rawName": "CÂY DƯƠNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F22"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F22",
+      "rawName": "CÂY DƯƠNG",
+      "canonicalName": "YAGAMI CÂY DƯƠNG",
+      "customerCode": "KH000218",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI HỒNG NGỰ 2",
+    "code": "KH000226",
+    "day": "THỨ 2",
+    "cell": "B23",
+    "dashboard": {
+      "customerCode": "KH000226",
+      "canonicalName": "YAGAMI HỒNG NGỰ 2",
+      "rawName": "YAGAMI HỒNG NGỰ 2",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "sourceCell": null,
+      "rawName": "HỒNG NGỰ 2",
+      "canonicalName": "YAGAMI HỒNG NGỰ 2",
+      "customerCode": "KH000226",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI TÂN HIỆP - ĐT",
+    "code": "KH000236",
+    "day": "THỨ 3",
+    "cell": "C23",
+    "dashboard": {
+      "customerCode": "KH000236",
+      "canonicalName": "YAGAMI TÂN HIỆP - ĐT",
+      "rawName": "YAGAMI TÂN HIỆP - ĐT",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI ÓC EO",
+    "code": "KH000181",
+    "day": "THỨ 4",
+    "cell": "D23",
+    "dashboard": {
+      "customerCode": "KH000181",
+      "canonicalName": "YAGAMI ÓC EO",
+      "rawName": "ÓC EO",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D23"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D23",
+      "rawName": "ÓC EO",
+      "canonicalName": "YAGAMI ÓC EO",
+      "customerCode": "KH000181",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI SA ĐÉC",
+    "code": "KH000018",
+    "day": "THỨ 6",
+    "cell": "F23",
+    "dashboard": {
+      "customerCode": "KH000018",
+      "canonicalName": "YAGAMI SA ĐÉC",
+      "rawName": "SA ĐÉC",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F24"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F24",
+      "rawName": "SA ĐÉC",
+      "canonicalName": "YAGAMI SA ĐÉC",
+      "customerCode": "KH000018",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI ĐẠI NGÃI",
+    "code": "KH000241",
+    "day": "THỨ 2",
+    "cell": "B24",
+    "dashboard": {
+      "customerCode": "KH000241",
+      "canonicalName": "YAGAMI ĐẠI NGÃI",
+      "rawName": "YAGAMI ĐẠI NGÃI",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI GÒ ĐEN",
+    "code": "KH000073",
+    "day": "THỨ 3",
+    "cell": "C24",
+    "dashboard": {
+      "customerCode": "KH000073",
+      "canonicalName": "YAGAMI GÒ ĐEN",
+      "rawName": "GÒ ĐEN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C13"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "sourceCell": "C13",
+      "rawName": "GÒ ĐEN",
+      "canonicalName": "YAGAMI GÒ ĐEN",
+      "customerCode": "KH000073",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI MINH LƯƠNG",
+    "code": "KH000178",
+    "day": "THỨ 4",
+    "cell": "D24",
+    "dashboard": {
+      "customerCode": "KH000178",
+      "canonicalName": "YAGAMI MINH LƯƠNG",
+      "rawName": "MINH LƯƠNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "D24"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "D24",
+      "rawName": "MINH LƯƠNG",
+      "canonicalName": "YAGAMI MINH LƯƠNG",
+      "customerCode": "KH000178",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI GÀNH HÀO",
+    "code": "KH000088",
+    "day": "THỨ 6",
+    "cell": "F24",
+    "dashboard": {
+      "customerCode": "KH000088",
+      "canonicalName": "YAGAMI GÀNH HÀO",
+      "rawName": "GÀNH HÀO",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F25"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F25",
+      "rawName": "GÀNH HÀO",
+      "canonicalName": "YAGAMI GÀNH HÀO",
+      "customerCode": "KH000088",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI MỸ XUYÊN",
+    "code": "KH000244",
+    "day": "THỨ 2",
+    "cell": "B25",
+    "dashboard": {
+      "customerCode": "KH000244",
+      "canonicalName": "YAGAMI MỸ XUYÊN",
+      "rawName": "YAGAMI MỸ XUYÊN",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI RẠCH KIẾN",
+    "code": "KH000242",
+    "day": "THỨ 3",
+    "cell": "C25",
+    "dashboard": {
+      "customerCode": "KH000242",
+      "canonicalName": "YAGAMI RẠCH KIẾN",
+      "rawName": "YAGAMI RẠCH KIẾN",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI BA CHÚC",
+    "code": "KH000228",
+    "day": "THỨ 4",
+    "cell": "D25",
+    "dashboard": {
+      "customerCode": "KH000228",
+      "canonicalName": "YAGAMI BA CHÚC",
+      "rawName": "YAGAMI BA CHÚC",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": null,
+      "rawName": "BA CHÚC",
+      "canonicalName": "YAGAMI BA CHÚC",
+      "customerCode": "KH000228",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI KIẾN TƯỜNG",
+    "code": "KH000027",
+    "day": "THỨ 6",
+    "cell": "F25",
+    "dashboard": {
+      "customerCode": "KH000027",
+      "canonicalName": "YAGAMI KIẾN TƯỜNG",
+      "rawName": "KIẾN TƯỜNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G4"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "G4",
+      "rawName": "KIẾN TƯỜNG",
+      "canonicalName": "YAGAMI KIẾN TƯỜNG",
+      "customerCode": "KH000027",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI SÓC TRĂNG",
+    "code": "KH000102",
+    "day": "THỨ 2",
+    "cell": "B26",
+    "dashboard": {
+      "customerCode": "KH000102",
+      "canonicalName": "YAGAMI SÓC TRĂNG",
+      "rawName": "SÓC TRĂNG",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 2",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "F23"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "F23",
+      "rawName": "SÓC TRĂNG",
+      "canonicalName": "YAGAMI SÓC TRĂNG",
+      "customerCode": "KH000102",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": null
+    }
+  },
+  {
+    "name": "YAGAMI BẾN TRE",
+    "code": "KH000248",
+    "day": "THỨ 3",
+    "cell": "C26",
+    "dashboard": {
+      "customerCode": "KH000248",
+      "canonicalName": "YAGAMI BẾN TRE",
+      "rawName": "YAGAMI BẾN TRE",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI CHÂU ĐỐC",
+    "code": "KH000033",
+    "day": "THỨ 4",
+    "cell": "D26",
+    "dashboard": {
+      "customerCode": "KH000033",
+      "canonicalName": "YAGAMI CHÂU ĐỐC",
+      "rawName": "CHÂU ĐỐC",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 3",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "C19"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 4",
+      "sourceCell": "C19",
+      "rawName": "CHÂU ĐỐC",
+      "canonicalName": "YAGAMI CHÂU ĐỐC",
+      "customerCode": "KH000033",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Moved from THỨ 3 to THỨ 4 from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI THẠNH HÓA",
+    "code": "KH000182",
+    "day": "THỨ 6",
+    "cell": "F26",
+    "dashboard": {
+      "customerCode": "KH000182",
+      "canonicalName": "YAGAMI THẠNH HÓA",
+      "rawName": "THẠNH HOÁ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G5"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "G5",
+      "rawName": "THẠNH HÓA",
+      "canonicalName": "YAGAMI THẠNH HÓA",
+      "customerCode": "KH000182",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI NHU GIA",
+    "code": "KH000250",
+    "day": "THỨ 2",
+    "cell": "B27",
+    "dashboard": null,
+    "goclaw": null
+  },
+  {
+    "name": "CHIBA BẾN TRE",
+    "code": "KH000249",
+    "day": "THỨ 3",
+    "cell": "C27",
+    "dashboard": null,
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI BÌNH HÒA",
+    "code": "KH000243",
+    "day": "THỨ 4",
+    "cell": "D27",
+    "dashboard": {
+      "customerCode": "KH000243",
+      "canonicalName": "YAGAMI BÌNH HÒA",
+      "rawName": "YAGAMI BÌNH HÒA",
+      "warehouse": "CAO_LANH",
+      "day": null,
+      "status": "ACTIVE",
+      "routeType": "UNSPECIFIED",
+      "sourceCell": null
+    },
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI ĐỨC HUỆ",
+    "code": "KH000195",
+    "day": "THỨ 6",
+    "cell": "F27",
+    "dashboard": {
+      "customerCode": "KH000195",
+      "canonicalName": "YAGAMI ĐỨC HUỆ",
+      "rawName": "ĐỨC HUỆ",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G6"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "G6",
+      "rawName": "ĐỨC HUỆ",
+      "canonicalName": "YAGAMI ĐỨC HUỆ",
+      "customerCode": "KH000195",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI BẾN NHỨT",
+    "code": "KH000255",
+    "day": "THỨ 4",
+    "cell": "D28",
+    "dashboard": null,
+    "goclaw": null
+  },
+  {
+    "name": "YAGAMI TÂN THẠNH",
+    "code": "KH000188",
+    "day": "THỨ 6",
+    "cell": "F28",
+    "dashboard": {
+      "customerCode": "KH000188",
+      "canonicalName": "YAGAMI TÂN THẠNH",
+      "rawName": "TÂN THẠNH",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G7"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "G7",
+      "rawName": "TÂN THẠNH",
+      "canonicalName": "YAGAMI TÂN THẠNH",
+      "customerCode": "KH000188",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI THÁP MƯỜI",
+    "code": "KH000083",
+    "day": "THỨ 6",
+    "cell": "F29",
+    "dashboard": {
+      "customerCode": "KH000083",
+      "canonicalName": "YAGAMI THÁP MƯỜI",
+      "rawName": "THÁP MƯỜI",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G8"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "G8",
+      "rawName": "THÁP MƯỜI",
+      "canonicalName": "YAGAMI THÁP MƯỜI",
+      "customerCode": "KH000083",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI TRƯỜNG XUÂN",
+    "code": "KH000211",
+    "day": "THỨ 6",
+    "cell": "F30",
+    "dashboard": {
+      "customerCode": "KH000211",
+      "canonicalName": "YAGAMI TRƯỜNG XUÂN",
+      "rawName": "TRƯỜNG XUÂN",
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 7",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "sourceCell": "G9"
+    },
+    "goclaw": {
+      "warehouse": "CAO_LANH",
+      "day": "THỨ 6",
+      "sourceCell": "G9",
+      "rawName": "TRƯỜNG XUÂN",
+      "canonicalName": "YAGAMI TRƯỜNG XUÂN",
+      "customerCode": "KH000211",
+      "status": "ACTIVE",
+      "routeType": "SCHEDULED_TRUCK",
+      "notes": "Updated from newest route image confirmed by Anh Khoa on 2026-08-20."
+    }
+  },
+  {
+    "name": "YAGAMI CÁI ĐÔI VÀM",
+    "code": "KH000251",
+    "day": "THỨ 6",
+    "cell": "F31",
+    "dashboard": null,
+    "goclaw": null
+  }
+]

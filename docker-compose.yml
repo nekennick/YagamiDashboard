@@ -29,6 +29,7 @@ services:
       - postgres
 
   web:
+    image: yagami-dashboard-web:latest
     secrets:
       - goclaw_gateway_token
       - kiotviet_internal_requests

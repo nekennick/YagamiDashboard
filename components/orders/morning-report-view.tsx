@@ -15,7 +15,13 @@ type MorningReport = {
 
 type StockPressure = { warehouse: string; code: string; demand: number; stock: number; reserved: number; available: number };
 
-export function MorningReportView({ initialReport }: { initialReport: MorningReport | null }) {
+export function MorningReportView({
+  initialReport,
+  readOnly = false
+}: {
+  initialReport: MorningReport | null;
+  readOnly?: boolean;
+}) {
   const [report, setReport] = useState(initialReport);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -23,6 +29,7 @@ export function MorningReportView({ initialReport }: { initialReport: MorningRep
   const missingBranches = useMemo(() => report ? parseMissingBranches(report.summary) : [], [report]);
 
   async function refresh() {
+    if (readOnly) return;
     setLoading(true);
     setError(null);
     try {
@@ -37,7 +44,7 @@ export function MorningReportView({ initialReport }: { initialReport: MorningRep
     }
   }
 
-  if (!report) return <EmptyReport loading={loading} onRefresh={refresh} />;
+  if (!report) return <EmptyReport loading={loading} onRefresh={refresh} readOnly={readOnly} />;
 
   const metrics = [
     ["Chi nhánh theo lịch", report.metrics.scheduledBranches, "text-slate-950 dark:text-white"],
@@ -47,27 +54,45 @@ export function MorningReportView({ initialReport }: { initialReport: MorningRep
     ["Cảnh báo tồn", countShortages(stockPressure), "text-red-700 dark:text-red-300"]
   ] as const;
 
-  return <div className="space-y-6">
-    <section className="flex flex-col gap-4 border-b border-slate-200 pb-6 dark:border-slate-800 sm:flex-row sm:items-start sm:justify-between">
-      <div>
-        <div className="inline-flex items-center gap-2 rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300"><CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />{formatDateTime(report.generatedAt)}</div>
-        <h1 className="mt-3 text-3xl font-semibold tracking-tight text-slate-950 text-balance dark:text-white">Lịch Đặt Hàng</h1>
-        <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">Tổng hợp từ báo cáo sáng</p>
+  return <div className="flex flex-col gap-4 sm:gap-6">
+    <section className="order-1 flex flex-col gap-3 border-b border-slate-200 pb-4 dark:border-slate-800 sm:flex-row sm:items-start sm:justify-between sm:gap-4 sm:pb-6">
+      <div className="min-w-0">
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300 sm:text-xs"><CalendarDays className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />{formatDateTime(report.generatedAt)}</div>
+          <div className="sm:hidden"><ReportStatus status={report.status} /></div>
+        </div>
+        <h1 className="mt-2.5 text-2xl font-semibold tracking-tight text-slate-950 text-balance dark:text-white sm:mt-3 sm:text-3xl">Lịch Đặt Hàng</h1>
+        <p className="mt-1 text-xs text-slate-600 dark:text-slate-400 sm:mt-2 sm:text-sm">Tổng hợp từ báo cáo sáng</p>
       </div>
-      <div className="flex flex-col items-start gap-2 sm:items-end"><ReportStatus status={report.status} /><RefreshButton loading={loading} onClick={refresh} />{error ? <p aria-live="polite" className="max-w-xs text-right text-xs text-red-600 dark:text-red-400">{error}</p> : null}</div>
+      <div className="hidden flex-col items-start gap-2 sm:flex sm:items-end"><ReportStatus status={report.status} />{!readOnly ? <RefreshButton loading={loading} onClick={refresh} /> : null}{error ? <p aria-live="polite" className="max-w-xs text-right text-xs text-red-600 dark:text-red-400">{error}</p> : null}</div>
+      {!readOnly ? <div className="flex items-center justify-between gap-2 sm:hidden"><RefreshButton loading={loading} onClick={refresh} />{error ? <p aria-live="polite" className="text-xs text-red-600 dark:text-red-400">{error}</p> : null}</div> : null}
     </section>
 
-    <section aria-label="Tổng quan đặt hàng" className="grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
-      {metrics.map(([label, value, color]) => <Card key={label} className="border-slate-200 shadow-none dark:border-slate-800"><CardContent className="p-4"><p className="text-sm font-medium text-slate-500 dark:text-slate-400">{label}</p><p className={`mt-2 text-3xl font-semibold tabular-nums ${color}`}>{value === undefined ? "—" : formatNumber(value)}</p></CardContent></Card>)}
+    <section aria-label="Tổng quan đặt hàng" className="order-2 grid grid-cols-6 gap-2.5 sm:gap-3 xl:grid-cols-5">
+      {metrics.map(([label, value, color], index) => (
+        <Card
+          key={label}
+          className={`border-slate-200 shadow-none dark:border-slate-800 ${
+            index < 3 ? "col-span-2" : "col-span-3"
+          } xl:col-span-1`}
+        >
+          <CardContent className="p-3 sm:p-4">
+            <p className="truncate text-[11px] font-medium text-slate-500 dark:text-slate-400 sm:text-sm">{label}</p>
+            <p className={`mt-1 text-2xl font-semibold tabular-nums sm:mt-2 sm:text-3xl ${color}`}>
+              {value === undefined ? "—" : formatNumber(value)}
+            </p>
+          </CardContent>
+        </Card>
+      ))}
     </section>
 
-    <ReportHighlights summary={report.summary} />
-    <MissingBranches groups={missingBranches} />
-    <OperationalReports summary={report.summary} />
-    <WarehouseTable warehouses={report.warehouses} />
-    {report.alerts.length > 0 ? <Alerts alerts={report.alerts} /> : null}
-    <StockPressureTable rows={stockPressure} />
-    <SourceReport summary={report.summary} />
+    <div className="order-5 md:order-3"><ReportHighlights summary={report.summary} /></div>
+    <div className="order-3 md:order-4"><MissingBranches groups={missingBranches} /></div>
+    <div className="order-4 md:order-5"><OperationalReports summary={report.summary} /></div>
+    <div className="order-6"><WarehouseTable warehouses={report.warehouses} /></div>
+    {report.alerts.length > 0 ? <div className="order-7"><Alerts alerts={report.alerts} /></div> : null}
+    <div className="order-8"><StockPressureTable rows={stockPressure} /></div>
+    <div className="order-9"><SourceReport summary={report.summary} /></div>
   </div>;
 }
 
@@ -80,21 +105,21 @@ function StockPressureTable({ rows }: { rows: StockPressure[] }) {
     <CardHeader className="border-b border-amber-100 bg-amber-50/70 dark:border-amber-500/10 dark:bg-amber-500/5">
       <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between"><div><CardTitle className="flex items-center gap-2 text-slate-950 dark:text-white"><PackageCheck className="h-5 w-5 text-amber-600 dark:text-amber-400" aria-hidden="true" />4 mã siết tồn</CardTitle><p className="mt-1 text-sm text-slate-600 dark:text-slate-400">Đơn theo lịch và gửi xe ngoài — ưu tiên kiểm tra số khả dụng.</p></div><p className={`w-fit rounded-full px-3 py-1 text-xs font-semibold ${shortages > 0 ? "bg-red-100 text-red-700 dark:bg-red-500/15 dark:text-red-300" : "bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"}`}>{shortages > 0 ? `${shortages} mã cần xử lý` : "Không có mã thiếu khả dụng"}</p></div>
     </CardHeader>
-    <CardContent className="p-0"><div className="overflow-x-auto"><table className="w-full min-w-[980px] text-sm"><thead className="bg-slate-50 text-center text-xs uppercase tracking-wide text-slate-500 dark:bg-slate-950 dark:text-slate-400"><tr><th className="px-5 py-3 text-left" rowSpan={2}>Mã hàng</th><th className="border-l border-slate-200 px-5 py-3 dark:border-slate-800" colSpan={4}>Cao Lãnh</th><th className="border-l border-slate-200 px-5 py-3 dark:border-slate-800" colSpan={4}>Bình Dương</th></tr><tr><StockColumnHeaders /><StockColumnHeaders /></tr></thead><tbody>{products.map((product) => <GroupedStockRow key={product.code} product={product} />)}</tbody></table></div></CardContent>
+    <CardContent className="p-0"><div className="overflow-x-auto"><table className="w-full min-w-[780px] sm:min-w-[980px] text-xs sm:text-sm"><thead className="bg-slate-50 text-center text-[11px] sm:text-xs uppercase tracking-wide text-slate-500 dark:bg-slate-950 dark:text-slate-400"><tr><th className="sticky left-0 z-10 bg-slate-50 px-3 py-2.5 text-left dark:bg-slate-950 sm:px-5 sm:py-3" rowSpan={2}>Mã hàng</th><th className="border-l border-slate-200 px-3 py-2.5 dark:border-slate-800 sm:px-5 sm:py-3" colSpan={4}>Cao Lãnh</th><th className="border-l border-slate-200 px-3 py-2.5 dark:border-slate-800 sm:px-5 sm:py-3" colSpan={4}>Bình Dương</th></tr><tr><StockColumnHeaders /><StockColumnHeaders /></tr></thead><tbody>{products.map((product) => <GroupedStockRow key={product.code} product={product} />)}</tbody></table></div></CardContent>
   </Card>;
 }
 
 function GroupedStockRow({ product }: { product: { code: string; caoLanh?: StockPressure; binhDuong?: StockPressure } }) {
   const isShort = [product.caoLanh, product.binhDuong].some((row) => row && row.available < row.demand);
-  return <tr className={`border-t border-slate-100 dark:border-slate-800 ${isShort ? "bg-red-50/60 dark:bg-red-500/5" : ""}`}><td className="px-5 py-4"><span translate="no" className="rounded-md bg-slate-100 px-2 py-1 font-mono text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-200">{product.code}</span></td><StockValueCells row={product.caoLanh} /><StockValueCells row={product.binhDuong} /></tr>;
+  return <tr className={`border-t border-slate-100 dark:border-slate-800 ${isShort ? "bg-red-50/60 dark:bg-red-500/5" : ""}`}><td className={`sticky left-0 z-10 px-3 py-3 sm:px-5 sm:py-4 ${isShort ? "bg-red-50 dark:bg-slate-900" : "bg-white dark:bg-slate-900"}`}><span translate="no" className="rounded-md bg-slate-100 px-2 py-1 font-mono text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-200">{product.code}</span></td><StockValueCells row={product.caoLanh} /><StockValueCells row={product.binhDuong} /></tr>;
 }
 
-function StockColumnHeaders() { return <><th className="border-l border-slate-200 px-4 py-2 dark:border-slate-800">Cần</th><th className="px-4 py-2">Tồn</th><th className="px-4 py-2">Giữ</th><th className="px-4 py-2">Khả dụng</th></>; }
+function StockColumnHeaders() { return <><th className="border-l border-slate-200 px-2.5 py-2 dark:border-slate-800 sm:px-4">Cần</th><th className="px-2.5 py-2 sm:px-4">Tồn</th><th className="px-2.5 py-2 sm:px-4">Giữ</th><th className="px-2.5 py-2 sm:px-4">Khả dụng</th></>; }
 
 function StockValueCells({ row }: { row?: StockPressure }) {
   if (!row) return <><EmptyNumberCell bordered /><EmptyNumberCell /><EmptyNumberCell /><EmptyNumberCell /></>;
   const isShort = row.available < row.demand;
-  return <><NumberCell value={row.demand} bordered /><NumberCell value={row.stock} /><NumberCell value={row.reserved} /><td className={`px-4 py-4 text-right text-base font-semibold tabular-nums ${isShort ? "text-red-700 dark:text-red-300" : "text-emerald-700 dark:text-emerald-300"}`}>{formatNumber(row.available)}</td></>;
+  return <><NumberCell value={row.demand} bordered /><NumberCell value={row.stock} /><NumberCell value={row.reserved} /><td className={`px-2.5 py-3 text-right text-sm font-semibold tabular-nums sm:px-4 sm:py-4 sm:text-base ${isShort ? "text-red-700 dark:text-red-300" : "text-emerald-700 dark:text-emerald-300"}`}>{formatNumber(row.available)}</td></>;
 }
 
 function ReportHighlights({ summary }: { summary: string }) {
@@ -135,7 +160,7 @@ function OperationalReports({ summary }: { summary: string }) {
 
 function WarehouseTable({ warehouses }: { warehouses: MorningReport["warehouses"] }) {
   if (warehouses.length === 0) return null;
-  return <Card><CardHeader><CardTitle className="flex items-center gap-2"><Warehouse className="h-5 w-5 text-slate-500" aria-hidden="true" />Đóng hàng theo kho</CardTitle></CardHeader><CardContent className="overflow-x-auto"><table className="w-full min-w-[760px] text-sm"><thead className="border-b border-slate-100 text-left text-xs uppercase tracking-wide text-slate-500 dark:border-slate-800 dark:text-slate-400"><tr><th className="px-3 py-3">Kho</th><th className="px-3 py-3 text-right">Theo lịch</th><th className="px-3 py-3 text-right">Chưa đặt</th><th className="px-3 py-3 text-right">Gửi xe ngoài</th><th className="px-3 py-3 text-right">Ngoài lịch</th></tr></thead><tbody>{warehouses.map((warehouse) => <tr className="border-b border-slate-100 last:border-0 dark:border-slate-800" key={warehouse.name}><td className="px-3 py-4 font-medium text-slate-900 dark:text-white"><div>{warehouse.name}</div><div className="mt-1 max-w-md truncate text-xs font-normal text-slate-500">{warehouse.scheduled?.branchNames.join(", ") || "Chưa có chi nhánh đặt"}</div></td><td className="px-3 py-4 text-right">{warehouse.scheduled ? <>{warehouse.scheduled.branches} CN · {warehouse.scheduled.orders} phiếu<div className="mt-1 text-xs text-slate-500">{formatCurrency(warehouse.scheduled.revenue)}</div></> : "—"}</td><td className="px-3 py-4 text-right">{warehouse.missingBranches?.length ?? 0}</td><td className="px-3 py-4 text-right">{warehouse.external ? <>{warehouse.external.branches} CN · {warehouse.external.orders} phiếu<div className="mt-1 text-xs text-slate-500">{formatCurrency(warehouse.external.revenue)}</div></> : "—"}</td><td className="px-3 py-4 text-right">{warehouse.otherSchedule ? <>{warehouse.otherSchedule.orders} phiếu<div className="mt-1 text-xs text-slate-500">{formatCurrency(warehouse.otherSchedule.revenue)}</div></> : "—"}</td></tr>)}</tbody></table></CardContent></Card>;
+  return <Card><CardHeader><CardTitle className="flex items-center gap-2"><Warehouse className="h-5 w-5 text-slate-500" aria-hidden="true" />Đóng hàng theo kho</CardTitle></CardHeader><CardContent><div className="space-y-3 md:hidden">{warehouses.map((warehouse) => <div key={warehouse.name} className="rounded-xl border border-slate-200 p-3.5 dark:border-slate-800"><div className="flex items-baseline justify-between gap-2"><p className="font-semibold text-slate-900 dark:text-white">{warehouse.name}</p><span className="text-xs font-medium text-amber-700 dark:text-amber-300">Chưa đặt: {warehouse.missingBranches?.length ?? 0}</span></div><p className="mt-1 line-clamp-2 text-xs text-slate-500">{warehouse.scheduled?.branchNames.join(", ") || "Chưa có chi nhánh đặt"}</p><div className="mt-3 grid grid-cols-3 gap-2 border-t border-slate-100 pt-2.5 text-xs dark:border-slate-800"><div><p className="text-slate-500">Theo lịch</p><p className="mt-0.5 font-semibold text-slate-900 dark:text-white">{warehouse.scheduled ? `${warehouse.scheduled.branches} CN · ${warehouse.scheduled.orders}` : "—"}</p>{warehouse.scheduled ? <p className="text-[11px] text-slate-500">{formatCurrency(warehouse.scheduled.revenue)}</p> : null}</div><div><p className="text-slate-500">Xe ngoài</p><p className="mt-0.5 font-semibold text-slate-900 dark:text-white">{warehouse.external ? `${warehouse.external.branches} CN · ${warehouse.external.orders}` : "—"}</p>{warehouse.external ? <p className="text-[11px] text-slate-500">{formatCurrency(warehouse.external.revenue)}</p> : null}</div><div><p className="text-slate-500">Ngoài lịch</p><p className="mt-0.5 font-semibold text-slate-900 dark:text-white">{warehouse.otherSchedule ? `${warehouse.otherSchedule.orders} phiếu` : "—"}</p>{warehouse.otherSchedule ? <p className="text-[11px] text-slate-500">{formatCurrency(warehouse.otherSchedule.revenue)}</p> : null}</div></div></div>)}</div><div className="hidden overflow-x-auto md:block"><table className="w-full min-w-[760px] text-sm"><thead className="border-b border-slate-100 text-left text-xs uppercase tracking-wide text-slate-500 dark:border-slate-800 dark:text-slate-400"><tr><th className="px-3 py-3">Kho</th><th className="px-3 py-3 text-right">Theo lịch</th><th className="px-3 py-3 text-right">Chưa đặt</th><th className="px-3 py-3 text-right">Gửi xe ngoài</th><th className="px-3 py-3 text-right">Ngoài lịch</th></tr></thead><tbody>{warehouses.map((warehouse) => <tr className="border-b border-slate-100 last:border-0 dark:border-slate-800" key={warehouse.name}><td className="px-3 py-4 font-medium text-slate-900 dark:text-white"><div>{warehouse.name}</div><div className="mt-1 max-w-md truncate text-xs font-normal text-slate-500">{warehouse.scheduled?.branchNames.join(", ") || "Chưa có chi nhánh đặt"}</div></td><td className="px-3 py-4 text-right">{warehouse.scheduled ? <>{warehouse.scheduled.branches} CN · {warehouse.scheduled.orders} phiếu<div className="mt-1 text-xs text-slate-500">{formatCurrency(warehouse.scheduled.revenue)}</div></> : "—"}</td><td className="px-3 py-4 text-right">{warehouse.missingBranches?.length ?? 0}</td><td className="px-3 py-4 text-right">{warehouse.external ? <>{warehouse.external.branches} CN · {warehouse.external.orders} phiếu<div className="mt-1 text-xs text-slate-500">{formatCurrency(warehouse.external.revenue)}</div></> : "—"}</td><td className="px-3 py-4 text-right">{warehouse.otherSchedule ? <>{warehouse.otherSchedule.orders} phiếu<div className="mt-1 text-xs text-slate-500">{formatCurrency(warehouse.otherSchedule.revenue)}</div></> : "—"}</td></tr>)}</tbody></table></div></CardContent></Card>;
 }
 
 function Alerts({ alerts }: { alerts: string[] }) {
@@ -146,10 +171,10 @@ function SourceReport({ summary }: { summary: string }) {
   return <details className="group rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900"><summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-sm font-semibold text-slate-900 marker:hidden dark:text-white"><span className="flex items-center gap-2"><ClipboardList className="h-5 w-5 text-slate-500" aria-hidden="true" />Báo cáo gốc</span><ChevronDown className="h-5 w-5 text-slate-500 transition-transform group-open:rotate-180" aria-hidden="true" /></summary><div className="border-t border-slate-100 p-4 dark:border-slate-800"><pre className="whitespace-pre-wrap break-words rounded-xl bg-slate-50 p-4 font-sans text-sm leading-6 text-slate-700 dark:bg-slate-950 dark:text-slate-300">{summary}</pre></div></details>;
 }
 
-function EmptyReport({ loading, onRefresh }: { loading: boolean; onRefresh: () => void }) { return <Card><CardContent className="flex min-h-72 flex-col items-center justify-center gap-3 p-8 text-center"><AlertTriangle className="h-8 w-8 text-amber-500" aria-hidden="true" /><div><p className="font-semibold text-slate-950 dark:text-white">Chưa tải được báo cáo sáng</p><p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Kiểm tra GoClaw rồi thử lại.</p></div><RefreshButton loading={loading} onClick={onRefresh} /></CardContent></Card>; }
+function EmptyReport({ loading, onRefresh, readOnly = false }: { loading: boolean; onRefresh: () => void; readOnly?: boolean }) { return <Card><CardContent className="flex min-h-72 flex-col items-center justify-center gap-3 p-8 text-center"><AlertTriangle className="h-8 w-8 text-amber-500" aria-hidden="true" /><div><p className="font-semibold text-slate-950 dark:text-white">Chưa tải được báo cáo sáng</p><p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{readOnly ? "Hiện chưa có dữ liệu báo cáo sáng mới nhất." : "Kiểm tra GoClaw rồi thử lại."}</p></div>{!readOnly ? <RefreshButton loading={loading} onClick={onRefresh} /> : null}</CardContent></Card>; }
 function ReportStatus({ status }: { status: MorningReport["status"] }) { return <span className={`rounded-full px-3 py-1 text-xs font-medium ${status === "ok" ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300" : "bg-red-50 text-red-700 dark:bg-red-500/10 dark:text-red-300"}`}>{status === "ok" ? "Báo cáo thành công" : "Báo cáo có lỗi"}</span>; }
-function NumberCell({ value, bordered = false }: { value: number; bordered?: boolean }) { return <td className={`px-4 py-4 text-right tabular-nums text-slate-700 dark:text-slate-300 ${bordered ? "border-l border-slate-200 dark:border-slate-800" : ""}`}>{formatNumber(value)}</td>; }
-function EmptyNumberCell({ bordered = false }: { bordered?: boolean }) { return <td className={`px-4 py-4 text-right text-slate-400 ${bordered ? "border-l border-slate-200 dark:border-slate-800" : ""}`}>—</td>; }
+function NumberCell({ value, bordered = false }: { value: number; bordered?: boolean }) { return <td className={`px-2.5 py-3 text-right tabular-nums text-slate-700 dark:text-slate-300 sm:px-4 sm:py-4 ${bordered ? "border-l border-slate-200 dark:border-slate-800" : ""}`}>{formatNumber(value)}</td>; }
+function EmptyNumberCell({ bordered = false }: { bordered?: boolean }) { return <td className={`px-2.5 py-3 text-right text-slate-400 sm:px-4 sm:py-4 ${bordered ? "border-l border-slate-200 dark:border-slate-800" : ""}`}>—</td>; }
 function RefreshButton({ loading, onClick }: { loading: boolean; onClick: () => void }) { return <button className="inline-flex h-10 items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 text-sm font-medium text-slate-700 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-400 focus-visible:ring-offset-2 disabled:cursor-wait disabled:opacity-60 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800" disabled={loading} onClick={onClick} type="button">{loading ? <LoaderCircle className="h-4 w-4 animate-spin" aria-hidden="true" /> : <RefreshCw className="h-4 w-4" aria-hidden="true" />}Làm mới</button>; }
 
 function parseStockPressure(summary: string) {

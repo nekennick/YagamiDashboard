@@ -207,9 +207,11 @@ const AppSidebar: React.FC<{
         }`}
       >
         <Link href="/" className="flex items-center gap-3">
-          <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-2xl bg-gradient-to-tr from-brand-600 to-brand-400 text-base font-semibold text-white shadow-theme-md transition-all duration-300">
-            Y
-          </div>
+          <img
+            src="/yagami-logo.png"
+            alt="Yagami Logo"
+            className="h-11 w-11 flex-shrink-0 object-contain"
+          />
           {showFullMenu && (
             <div className="flex flex-col opacity-100 transition-opacity duration-300">
               <span className="text-base font-bold text-gray-800 dark:text-white tracking-wide">
