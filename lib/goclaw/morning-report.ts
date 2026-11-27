@@ -140,11 +140,119 @@ function createSummaryReport(summary: string, generatedAt: string, error: string
       missingBranches: extractCount(summary, /Chi nhánh chưa đặt:\s*([\d.]+)\s*chi nhánh/i),
       scheduledOrders: extractCount(summary, /Chi nhánh đã đặt:[^/]*\/\s*([\d.]+)\s*phiếu/i)
     },
-    warehouses: [],
+    warehouses: parseWarehousesFromSummary(summary),
     stockWarnings: [],
-    alerts: [] ,
+    alerts: parseAlertsFromSummary(summary),
     source
   };
+}
+
+function parseWarehousesFromSummary(summary: string): WarehouseReport[] {
+  const warehouses: WarehouseReport[] = [];
+  const getOrCreate = (rawName: string) => {
+    const cleanName = rawName.trim();
+    const key = cleanName.replace(/\s+/g, " ").toLocaleUpperCase("vi-VN");
+    let item = warehouses.find(
+      (w) => w.name.replace(/\s+/g, " ").toLocaleUpperCase("vi-VN") === key
+    );
+    if (!item) {
+      item = { name: cleanName };
+      warehouses.push(item);
+    }
+    return item;
+  };
+
+  // 1. Đóng hàng theo lịch
+  const scheduledSection = extractSummarySection(summary, "Đóng hàng theo lịch", "Chi nhánh chưa đặt");
+  for (const [, name, body] of scheduledSection.matchAll(/🏭\s*([^:\n]+):\s*([\s\S]*?)(?=🏭|$)/g)) {
+    const countsMatch = body.match(
+      /•\s*([\d.]+)\s*chi nhánh\s*\/\s*([\d.]+)\s*phiếu\s*\/\s*([\d.]+)\s*đ/i
+    );
+    const lines = body
+      .split("\n")
+      .map((l) => l.trim())
+      .filter((l) => l.startsWith("•"));
+    const branchLine = lines.length >= 2 ? lines[1].replace(/^•\s*/, "").trim() : "";
+    const branchNames =
+      branchLine && branchLine.toLowerCase() !== "không có"
+        ? branchLine.split(",").map((b) => b.trim()).filter(Boolean)
+        : [];
+    const w = getOrCreate(name);
+    if (countsMatch) {
+      w.scheduled = {
+        branches: toNumber(countsMatch[1]),
+        orders: toNumber(countsMatch[2]),
+        revenue: toNumber(countsMatch[3]),
+        branchNames
+      };
+    }
+  }
+
+  // 2. Chi nhánh chưa đặt
+  const missingSection = extractSummarySection(summary, "Chi nhánh chưa đặt", "Gửi xe ngoài");
+  for (const [, name, listText] of missingSection.matchAll(/•\s*([^:\n]+):\s*([^\n]+)/g)) {
+    const w = getOrCreate(name);
+    const lower = listText.trim().toLowerCase();
+    if (!lower || lower === "không có" || lower === "không" || lower.startsWith("không có ")) {
+      w.missingBranches = [];
+    } else {
+      w.missingBranches = listText
+        .split(",")
+        .map((b) => b.trim())
+        .filter((b) => b && b.toLowerCase() !== "không có")
+        .map((b) => ({ name: b }));
+    }
+  }
+
+  // 3. Gửi xe ngoài hôm nay
+  const externalSection = extractSummarySection(summary, "Gửi xe ngoài hôm nay", "Đơn ngoài lịch khác");
+  for (const [, name, branches, orders, revenue] of externalSection.matchAll(
+    /•\s*([^:\n]+):\s*([\d.]+)\s*chi nhánh\s*\/\s*([\d.]+)\s*phiếu\s*\/\s*([\d.]+)\s*đ/gi
+  )) {
+    const w = getOrCreate(name);
+    w.external = {
+      branches: toNumber(branches),
+      orders: toNumber(orders),
+      revenue: toNumber(revenue)
+    };
+  }
+
+  // 4. Đơn ngoài lịch khác
+  const otherSection = extractSummarySection(summary, "Đơn ngoài lịch khác", "4 mã siết tồn");
+  for (const [, name, orders, revenue] of otherSection.matchAll(
+    /•\s*([^:\n]+):\s*([\d.]+)\s*phiếu\s*\/\s*([\d.]+)\s*đ/gi
+  )) {
+    const w = getOrCreate(name);
+    w.otherSchedule = {
+      orders: toNumber(orders),
+      revenue: toNumber(revenue)
+    };
+  }
+
+  return warehouses;
+}
+
+function parseAlertsFromSummary(summary: string): string[] {
+  const section = extractSummarySection(summary, "Cần theo dõi", "");
+  if (!section) return [];
+  return section
+    .split("\n")
+    .map((line) => line.trim())
+    .filter((line) => line.startsWith("•"))
+    .map((line) => line.replace(/^•\s*/, "").trim())
+    .filter(Boolean);
+}
+
+function extractSummarySection(summary: string, start: string, end: string) {
+  const lower = summary.toLocaleLowerCase();
+  const startIdx = lower.lastIndexOf(start.toLocaleLowerCase());
+  if (startIdx < 0) return "";
+  const endIdx = end ? lower.indexOf(end.toLocaleLowerCase(), startIdx + start.length) : -1;
+  return summary.slice(startIdx, endIdx < 0 ? summary.length : endIdx);
+}
+
+function toNumber(value: string) {
+  return Number(value.replaceAll(".", "")) || 0;
 }
 
 function extractCount(summary: string, pattern: RegExp) {

@@ -75,8 +75,9 @@ export function parseCurlSession(raw: string): { baseUrl: string; headers: Recor
 
   const cleaned = raw.replace(/\^\r?\n/g, " ").replace(/\^/g, "").replace(/\\\r?\n/g, " ");
 
-  const urlMatch = cleaned.match(/https:\/\/[^'"\s]+\.kiotviet\.(?:vn|com)/i);
-  const baseUrl = urlMatch ? new URL(urlMatch[0]).origin : "https://api-man1.kiotviet.vn";
+  // Chỉ nhận API host (api-man*.kiotviet.vn), tuyệt đối không lấy nhầm domain web từ Origin/Referer
+  const apiUrlMatch = cleaned.match(/https:\/\/api-man[^'"\s/]*\.kiotviet\.(?:vn|com)/i);
+  const baseUrl = apiUrlMatch ? new URL(apiUrlMatch[0]).origin : "https://api-man1.kiotviet.vn";
 
   const headers: Record<string, string> = {};
   for (const match of cleaned.matchAll(/-H\s+['"]([^:'"]+):\s*([^'"]*)['"]/gi)) {
@@ -97,12 +98,14 @@ export function parseCurlSession(raw: string): { baseUrl: string; headers: Recor
     }
   }
 
-  // Tìm Authorization token
+  // Tìm Authorization token (hỗ trợ dán nguyên cURL hoặc chỉ dán Bearer/JWT token)
   let token = "";
   if (headers.authorization) {
     token = headers.authorization.replace(/^Bearer\s+/i, "").trim();
   } else {
-    const tokenMatch = cleaned.match(/Bearer\s+([A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+)/i);
+    const tokenMatch =
+      cleaned.match(/Bearer\s+([A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+)/i) ??
+      cleaned.match(/\b(eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+)\b/);
     if (tokenMatch) {
       token = tokenMatch[1].trim();
       headers.authorization = `Bearer ${token}`;
@@ -110,6 +113,15 @@ export function parseCurlSession(raw: string): { baseUrl: string; headers: Recor
   }
 
   if (!token) return null;
+
+  // Bổ sung retailer / branchid từ JWT nếu cURL copy thiếu header
+  const jwtPayload = decodeJwtPayload(token);
+  if (jwtPayload?.kvrcode && !headers.retailer) {
+    headers.retailer = String(jwtPayload.kvrcode);
+  }
+  if (jwtPayload?.kvbid && !headers.branchid) {
+    headers.branchid = String(jwtPayload.kvbid);
+  }
 
   return { baseUrl, headers, token };
 }
